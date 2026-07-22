@@ -1,0 +1,7 @@
+var g_db_data = [
+{dummy:0},
+{name:'dr_cg',f:1,type:6,id:442,tb:'15',h:'15',m:'0',hp:'100.00%',cov:['100.00%','G'],g:'100.00%',gp:['100.00%','G'],opts:[[],['merge_instance','auto(true)']],hdlPath:'/apb_package/apb_driver',parent:'440'},
+{name:'mon_cg',f:1,type:6,id:455,tb:'19',h:'14',m:'5',hp:'73.68%',cov:['80.00%','Y'],g:'100.00%',gp:['80.00%','Y'],opts:[[],['merge_instance','auto(true)']],hdlPath:'/apb_package/apb_monitor',parent:'453'},
+{name:'dr_cg',f:1,type:6,id:670,tb:'15',h:'15',m:'0',hp:'100.00%',cov:['100.00%','G'],g:'100.00%',gp:['100.00%','G'],opts:[[],['merge_instance','true']],hdlPath:'work.apb_package::apb_driver',parent:'668'},
+{name:'mon_cg',f:1,type:6,id:683,tb:'19',h:'14',m:'5',hp:'73.68%',cov:['80.00%','Y'],g:'100.00%',gp:['80.00%','Y'],opts:[[],['merge_instance','true']],hdlPath:'work.apb_package::apb_monitor',parent:'681'}];
+processConsCovergroupsData(g_db_data);

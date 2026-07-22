@@ -1,0 +1,220 @@
+# vsim -vopt work.top -voptargs="+acc=npr" -assertdebug -l apb.log -coverage -c -do "coverage save -onexit -assert -directive -cvg -codeAll apb.ucdb; run -all; exit" 
+# Start time: 15:50:00 on Jul 22,2026
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# //  Questa Sim
+# //  Version 10.6c linux Jul 25 2017
+# //
+# //  Copyright 1991-2017 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  QuestaSim and its associated documentation contain trade
+# //  secrets and commercial or financial information that are the property of
+# //  Mentor Graphics Corporation and are privileged, confidential,
+# //  and exempt from disclosure under the Freedom of Information Act,
+# //  5 U.S.C. Section 552. Furthermore, this information
+# //  is prohibited from disclosure under the Trade Secrets Act,
+# //  18 U.S.C. Section 1905.
+# //
+# Loading sv_std.std
+# Loading work.apb_if(fast)
+# Loading work.apb_package(fast)
+# Loading work.top(fast)
+# Loading work.apb_if(fast)
+# Loading work.apb_master(fast)
+# ** Warning: (vsim-8441) apb_driver.sv(46): Clocking block output vif.drv_cb.addr_in is not legal in this
+# or another expression.
+#    Time: 0 ns  Iteration: 0  Region: /apb_package File: apb_package.sv
+# ** Warning: (vsim-8441) apb_driver.sv(39): Clocking block output vif.drv_cb.prdata is not legal in this
+# or another expression.
+#    Time: 0 ns  Iteration: 0  Region: /apb_package File: apb_package.sv
+# ** Warning: (vsim-8441) apb_driver.sv(42): Clocking block output vif.drv_cb.pready is not legal in this
+# or another expression.
+#    Time: 0 ns  Iteration: 0  Region: /apb_package File: apb_package.sv
+# ** Warning: (vsim-8441) apb_driver.sv(45): Clocking block output vif.drv_cb.pslverr is not legal in this
+# or another expression.
+#    Time: 0 ns  Iteration: 0  Region: /apb_package File: apb_package.sv
+# ** Warning: (vsim-8441) apb_driver.sv(41): Clocking block output vif.drv_cb.strb_in is not legal in this
+# or another expression.
+#    Time: 0 ns  Iteration: 0  Region: /apb_package File: apb_package.sv
+# ** Warning: (vsim-8441) apb_driver.sv(43): Clocking block output vif.drv_cb.transfer is not legal in this
+# or another expression.
+#    Time: 0 ns  Iteration: 0  Region: /apb_package File: apb_package.sv
+# ** Warning: (vsim-8441) apb_driver.sv(40): Clocking block output vif.drv_cb.wdata_in is not legal in this
+# or another expression.
+#    Time: 0 ns  Iteration: 0  Region: /apb_package File: apb_package.sv
+# ** Warning: (vsim-8441) apb_driver.sv(44): Clocking block output vif.drv_cb.write_read is not legal in this
+# or another expression.
+#    Time: 0 ns  Iteration: 0  Region: /apb_package File: apb_package.sv
+# ** Warning: (vsim-8441) apb_driver.sv(45): Clocking block output vif.drv_cb.pslverr is not legal in this
+# or another expression.
+#    Time: 0 ns  Iteration: 0  Region: /apb_package File: apb_package.sv
+# ** Warning: (vsim-8441) apb_driver.sv(42): Clocking block output vif.drv_cb.pready is not legal in this
+# or another expression.
+#    Time: 0 ns  Iteration: 0  Region: /apb_package File: apb_package.sv
+# ** Warning: (vsim-8441) apb_driver.sv(39): Clocking block output vif.drv_cb.prdata is not legal in this
+# or another expression.
+#    Time: 0 ns  Iteration: 0  Region: /apb_package File: apb_package.sv
+# ** Warning: (vsim-8441) apb_driver.sv(41): Clocking block output vif.drv_cb.strb_in is not legal in this
+# or another expression.
+#    Time: 0 ns  Iteration: 0  Region: /apb_package File: apb_package.sv
+# ** Warning: (vsim-8441) apb_driver.sv(40): Clocking block output vif.drv_cb.wdata_in is not legal in this
+# or another expression.
+#    Time: 0 ns  Iteration: 0  Region: /apb_package File: apb_package.sv
+# ** Warning: (vsim-8441) apb_driver.sv(46): Clocking block output vif.drv_cb.addr_in is not legal in this
+# or another expression.
+#    Time: 0 ns  Iteration: 0  Region: /apb_package File: apb_package.sv
+# ** Warning: (vsim-8441) apb_driver.sv(44): Clocking block output vif.drv_cb.write_read is not legal in this
+# or another expression.
+#    Time: 0 ns  Iteration: 0  Region: /apb_package File: apb_package.sv
+# ** Warning: (vsim-8441) apb_driver.sv(43): Clocking block output vif.drv_cb.transfer is not legal in this
+# or another expression.
+#    Time: 0 ns  Iteration: 0  Region: /apb_package File: apb_package.sv
+# ** Warning: (vsim-8441) apb_driver.sv(46): Clocking block output vif.drv_cb.addr_in is not legal in this
+# or another expression.
+#    Time: 0 ns  Iteration: 0  Region: /apb_package File: apb_package.sv
+# ** Warning: (vsim-8441) apb_driver.sv(45): Clocking block output vif.drv_cb.pslverr is not legal in this
+# or another expression.
+#    Time: 0 ns  Iteration: 0  Region: /apb_package File: apb_package.sv
+# ** Warning: (vsim-8441) apb_driver.sv(44): Clocking block output vif.drv_cb.write_read is not legal in this
+# or another expression.
+#    Time: 0 ns  Iteration: 0  Region: /apb_package File: apb_package.sv
+# ** Warning: (vsim-8441) apb_driver.sv(43): Clocking block output vif.drv_cb.transfer is not legal in this
+# or another expression.
+#    Time: 0 ns  Iteration: 0  Region: /apb_package File: apb_package.sv
+# ** Warning: (vsim-8441) apb_driver.sv(42): Clocking block output vif.drv_cb.pready is not legal in this
+# or another expression.
+#    Time: 0 ns  Iteration: 0  Region: /apb_package File: apb_package.sv
+# ** Warning: (vsim-8441) apb_driver.sv(41): Clocking block output vif.drv_cb.strb_in is not legal in this
+# or another expression.
+#    Time: 0 ns  Iteration: 0  Region: /apb_package File: apb_package.sv
+# ** Warning: (vsim-8441) apb_driver.sv(40): Clocking block output vif.drv_cb.wdata_in is not legal in this
+# or another expression.
+#    Time: 0 ns  Iteration: 0  Region: /apb_package File: apb_package.sv
+# ** Warning: (vsim-8441) apb_driver.sv(39): Clocking block output vif.drv_cb.prdata is not legal in this
+# or another expression.
+#    Time: 0 ns  Iteration: 0  Region: /apb_package File: apb_package.sv
+# coverage save -onexit -assert -directive -cvg -codeAll apb.ucdb
+#  run -all
+# ** Warning: (vsim-3881) apb_driver.sv(10): Sign-and-Width conversion applied in bin 'high' for Coverpoint 'prdata_cp'. Value '-2147483648' changed to '0 (minimum)' value.
+#    Time: 0 ns  Iteration: 0  Instance: /top
+# ** Warning: (vsim-3881) apb_driver.sv(10): Sign-and-Width conversion applied in bin 'high' for Coverpoint 'prdata_cp'. Value '-1' changed to '0 (minimum)' value.
+#    Time: 0 ns  Iteration: 0  Instance: /top
+# ** Warning: (vsim-8475) apb_driver.sv(10): The invalid value range [-2147483648 : -1] is found in bin 'high' of Coverpoint 'prdata_cp'. It will be ignored.
+#    Time: 0 ns  Iteration: 0  Instance: /top
+# ** Warning: (vsim-8549) After dropping the illegal, ignore or invalid values, the values list associated with scalar bin 'high' in Coverpoint 'prdata_cp' of Covergroup instance '\/apb_package::apb_driver::dr_cg ' has converged to empty list. The bin will be taken out of coverage calculation.
+#    Time: 0 ns  Iteration: 0  Instance: /top
+# ** Warning: (vsim-3881) apb_driver.sv(16): Sign-and-Width conversion applied in bin 'low' for Coverpoint 'addr_in_cp'. Value '2147483647' changed to '255 (maximum)' value.
+#    Time: 0 ns  Iteration: 0  Instance: /top
+# ** Warning: (vsim-3882) apb_driver.sv(16): Out of bounds value range in bin 'low' for Coverpoint 'addr_in_cp' converted to nearest valid bounded range of [0:255].
+#    Time: 0 ns  Iteration: 0  Instance: /top
+# ** Warning: (vsim-3881) apb_driver.sv(17): Sign-and-Width conversion applied in bin 'high' for Coverpoint 'addr_in_cp'. Value '-2147483648' changed to '0 (minimum)' value.
+#    Time: 0 ns  Iteration: 0  Instance: /top
+# ** Warning: (vsim-3881) apb_driver.sv(17): Sign-and-Width conversion applied in bin 'high' for Coverpoint 'addr_in_cp'. Value '-1' changed to '0 (minimum)' value.
+#    Time: 0 ns  Iteration: 0  Instance: /top
+# ** Warning: (vsim-8475) apb_driver.sv(17): The invalid value range [-2147483648 : -1] is found in bin 'high' of Coverpoint 'addr_in_cp'. It will be ignored.
+#    Time: 0 ns  Iteration: 0  Instance: /top
+# ** Warning: (vsim-8549) After dropping the illegal, ignore or invalid values, the values list associated with scalar bin 'high' in Coverpoint 'addr_in_cp' of Covergroup instance '\/apb_package::apb_driver::dr_cg ' has converged to empty list. The bin will be taken out of coverage calculation.
+#    Time: 0 ns  Iteration: 0  Instance: /top
+# ** Warning: (vsim-3881) apb_monitor.sv(9): Sign-and-Width conversion applied in bin 'low' for Coverpoint 'paddr_cp'. Value '2147483647' changed to '255 (maximum)' value.
+#    Time: 0 ns  Iteration: 0  Instance: /top
+# ** Warning: (vsim-3882) apb_monitor.sv(9): Out of bounds value range in bin 'low' for Coverpoint 'paddr_cp' converted to nearest valid bounded range of [0:255].
+#    Time: 0 ns  Iteration: 0  Instance: /top
+# ** Warning: (vsim-3881) apb_monitor.sv(10): Sign-and-Width conversion applied in bin 'high' for Coverpoint 'paddr_cp'. Value '-2147483648' changed to '0 (minimum)' value.
+#    Time: 0 ns  Iteration: 0  Instance: /top
+# ** Warning: (vsim-3881) apb_monitor.sv(10): Sign-and-Width conversion applied in bin 'high' for Coverpoint 'paddr_cp'. Value '-1' changed to '0 (minimum)' value.
+#    Time: 0 ns  Iteration: 0  Instance: /top
+# ** Warning: (vsim-8475) apb_monitor.sv(10): The invalid value range [-2147483648 : -1] is found in bin 'high' of Coverpoint 'paddr_cp'. It will be ignored.
+#    Time: 0 ns  Iteration: 0  Instance: /top
+# ** Warning: (vsim-8549) After dropping the illegal, ignore or invalid values, the values list associated with scalar bin 'high' in Coverpoint 'paddr_cp' of Covergroup instance '\/apb_package::apb_monitor::mon_cg ' has converged to empty list. The bin will be taken out of coverage calculation.
+#    Time: 0 ns  Iteration: 0  Instance: /top
+# ** Warning: (vsim-3881) apb_monitor.sv(18): Sign-and-Width conversion applied in bin 'high' for Coverpoint 'pwdata_cp'. Value '-2147483648' changed to '0 (minimum)' value.
+#    Time: 0 ns  Iteration: 0  Instance: /top
+# ** Warning: (vsim-3881) apb_monitor.sv(18): Sign-and-Width conversion applied in bin 'high' for Coverpoint 'pwdata_cp'. Value '-1' changed to '0 (minimum)' value.
+#    Time: 0 ns  Iteration: 0  Instance: /top
+# ** Warning: (vsim-8475) apb_monitor.sv(18): The invalid value range [-2147483648 : -1] is found in bin 'high' of Coverpoint 'pwdata_cp'. It will be ignored.
+#    Time: 0 ns  Iteration: 0  Instance: /top
+# ** Warning: (vsim-8549) After dropping the illegal, ignore or invalid values, the values list associated with scalar bin 'high' in Coverpoint 'pwdata_cp' of Covergroup instance '\/apb_package::apb_monitor::mon_cg ' has converged to empty list. The bin will be taken out of coverage calculation.
+#    Time: 0 ns  Iteration: 0  Instance: /top
+# ==========================================================================================
+# DRIVER hit reset@:30
+# MONITOR at time = 50:paddr=0,psel=0,penable=0,pwrite=0,transfer_done=0,pwdata=0,rdata_out=0,pstrb=0,error=0
+# INPUT MONITOR @ 50
+# addr=0 transfer=0 write=0  wdata=0 strb=0 pready=0 prdata=0 pslverr=0
+# DATA MATCH SUCCESSFUL. MATCH count = 1
+# S==========================================================================================
+# SCOREBOARD:matches = 1 , misses:0
+# ==========================================================================================
+# DRIVER has driven the data to DUT @:130
+# DRIVER @ 130 : transfer=1 write_read=0 addr_in=52 wdata_in=903d912b strb_in=111 prdata=ab3fb39a pready=1 pslverr=1
+# DRIVER:INPUT FUNCTIONAL COVERAGE = 53
+# MONITOR at time = 170:paddr=52,psel=1,penable=1,pwrite=0,transfer_done=0,pwdata=0,rdata_out=0,pstrb=0,error=0
+# INPUT MONITOR @ 170
+# addr=52 transfer=1 write=0  wdata=903d912b strb=111 pready=1 prdata=ab3fb39a pslverr=1
+# DATA FAILED. MISS count = 1
+# S==========================================================================================
+# SCOREBOARD:matches = 1 , misses:1
+# ==========================================================================================
+# DRIVER has driven the data to DUT @:230
+# DRIVER @ 230 : transfer=1 write_read=0 addr_in=1a wdata_in=78eb517b strb_in=1000 prdata=e17bc742 pready=1 pslverr=0
+# DRIVER:INPUT FUNCTIONAL COVERAGE = 59
+# MONITOR at time = 290:paddr=1a,psel=1,penable=1,pwrite=0,transfer_done=0,pwdata=0,rdata_out=e17bc742,pstrb=0,error=0
+# INPUT MONITOR @ 290
+# addr=1a transfer=1 write=0  wdata=78eb517b strb=1000 pready=1 prdata=e17bc742 pslverr=0
+# DATA FAILED. MISS count = 2
+# S==========================================================================================
+# SCOREBOARD:matches = 1 , misses:2
+# ==========================================================================================
+# DRIVER has driven the data to DUT @:330
+# DRIVER @ 330 : transfer=1 write_read=1 addr_in=98 wdata_in=16416385 strb_in=1100 prdata=9559b154 pready=1 pslverr=0
+# DRIVER:INPUT FUNCTIONAL COVERAGE = 66
+# MONITOR at time = 410:paddr=98,psel=1,penable=1,pwrite=1,transfer_done=0,pwdata=16416385,rdata_out=9559b154,pstrb=12,error=0
+# INPUT MONITOR @ 410
+# addr=98 transfer=1 write=1  wdata=16416385 strb=1100 pready=1 prdata=9559b154 pslverr=0
+# DATA FAILED. MISS count = 3
+# S==========================================================================================
+# SCOREBOARD:matches = 1 , misses:3
+# ==========================================================================================
+# DRIVER has driven the data to DUT @:430
+# DRIVER @ 430 : transfer=1 write_read=1 addr_in=eb wdata_in=659b78f4 strb_in=1110 prdata=2d714fc8 pready=1 pslverr=0
+# DRIVER:INPUT FUNCTIONAL COVERAGE = 78
+# ==========================================================================================
+# DRIVER has driven the data to DUT @:530
+# DRIVER @ 530 : transfer=1 write_read=0 addr_in=6c wdata_in=1371af59 strb_in=1010 prdata=decb92ad pready=1 pslverr=0
+# DRIVER:INPUT FUNCTIONAL COVERAGE = 78
+# MONITOR at time = 530:paddr=eb,psel=1,penable=1,pwrite=1,transfer_done=0,pwdata=659b78f4,rdata_out=9559b154,pstrb=14,error=0
+# INPUT MONITOR @ 530
+# addr=eb transfer=1 write=1  wdata=659b78f4 strb=1110 pready=1 prdata=2d714fc8 pslverr=0
+# DATA FAILED. MISS count = 4
+# S==========================================================================================
+# SCOREBOARD:matches = 1 , misses:4
+# ==========================================================================================
+# DRIVER has driven the data to DUT @:630
+# DRIVER @ 630 : transfer=1 write_read=1 addr_in=be wdata_in=4f615c87 strb_in=1111 prdata=d2f08c5a pready=1 pslverr=1
+# DRIVER:INPUT FUNCTIONAL COVERAGE = 78
+# MONITOR at time = 650:paddr=6c,psel=1,penable=1,pwrite=0,transfer_done=0,pwdata=0,rdata_out=decb92ad,pstrb=0,error=0
+# INPUT MONITOR @ 650
+# addr=be transfer=1 write=1  wdata=4f615c87 strb=1111 pready=1 prdata=d2f08c5a pslverr=1
+# DATA FAILED. MISS count = 5
+# S==========================================================================================
+# SCOREBOARD:matches = 1 , misses:5
+# ==========================================================================================
+# DRIVER has driven the data to DUT @:730
+# DRIVER @ 730 : transfer=1 write_read=0 addr_in=8f wdata_in=90e68ee6 strb_in=1101 prdata=83de67e1 pready=1 pslverr=0
+# DRIVER:INPUT FUNCTIONAL COVERAGE = 78
+# MONITOR at time = 770:paddr=8f,psel=1,penable=1,pwrite=0,transfer_done=0,pwdata=0,rdata_out=d2f08c5a,pstrb=0,error=0
+# INPUT MONITOR @ 770
+# addr=8f transfer=1 write=0  wdata=90e68ee6 strb=1101 pready=1 prdata=83de67e1 pslverr=0
+# DATA FAILED. MISS count = 6
+# S==========================================================================================
+# SCOREBOARD:matches = 1 , misses:6
+# MONITOR at time = 890:paddr=8f,psel=1,penable=1,pwrite=0,transfer_done=0,pwdata=0,rdata_out=83de67e1,pstrb=0,error=0
+# INPUT MONITOR @ 890
+# addr=8f transfer=1 write=0  wdata=90e68ee6 strb=1101 pready=1 prdata=83de67e1 pslverr=0
+# DATA FAILED. MISS count = 7
+# S==========================================================================================
+# SCOREBOARD:matches = 1 , misses:7
+# ** Note: $finish    : apb_top.sv(30)
+#    Time: 1010 ns  Iteration: 3  Instance: /top
+# Saving coverage database on exit...
+# End time: 15:50:02 on Jul 22,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 44
