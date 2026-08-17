@@ -1,5 +1,5 @@
 # vsim -vopt work.top -voptargs="+acc=npr" -assertdebug -l apb.log -coverage -c -do "coverage save -onexit -assert -directive -cvg -codeAll apb.ucdb; run -all; exit" 
-# Start time: 15:50:00 on Jul 22,2026
+# Start time: 07:00:51 on Jul 30,2026
 # ** Note: (vsim-3813) Design is being optimized due to module recompilation...
 # //  Questa Sim
 # //  Version 10.6c linux Jul 25 2017
@@ -21,97 +21,97 @@
 # Loading work.top(fast)
 # Loading work.apb_if(fast)
 # Loading work.apb_master(fast)
-# ** Warning: (vsim-8441) apb_driver.sv(46): Clocking block output vif.drv_cb.addr_in is not legal in this
+# ** Warning: (vsim-8441) apb_driver.sv(47): Clocking block output vif.drv_cb.addr_in is not legal in this
 # or another expression.
 #    Time: 0 ns  Iteration: 0  Region: /apb_package File: apb_package.sv
-# ** Warning: (vsim-8441) apb_driver.sv(39): Clocking block output vif.drv_cb.prdata is not legal in this
+# ** Warning: (vsim-8441) apb_driver.sv(40): Clocking block output vif.drv_cb.prdata is not legal in this
 # or another expression.
 #    Time: 0 ns  Iteration: 0  Region: /apb_package File: apb_package.sv
-# ** Warning: (vsim-8441) apb_driver.sv(42): Clocking block output vif.drv_cb.pready is not legal in this
+# ** Warning: (vsim-8441) apb_driver.sv(43): Clocking block output vif.drv_cb.pready is not legal in this
 # or another expression.
 #    Time: 0 ns  Iteration: 0  Region: /apb_package File: apb_package.sv
-# ** Warning: (vsim-8441) apb_driver.sv(45): Clocking block output vif.drv_cb.pslverr is not legal in this
+# ** Warning: (vsim-8441) apb_driver.sv(46): Clocking block output vif.drv_cb.pslverr is not legal in this
 # or another expression.
 #    Time: 0 ns  Iteration: 0  Region: /apb_package File: apb_package.sv
-# ** Warning: (vsim-8441) apb_driver.sv(41): Clocking block output vif.drv_cb.strb_in is not legal in this
+# ** Warning: (vsim-8441) apb_driver.sv(42): Clocking block output vif.drv_cb.strb_in is not legal in this
 # or another expression.
 #    Time: 0 ns  Iteration: 0  Region: /apb_package File: apb_package.sv
-# ** Warning: (vsim-8441) apb_driver.sv(43): Clocking block output vif.drv_cb.transfer is not legal in this
+# ** Warning: (vsim-8441) apb_driver.sv(44): Clocking block output vif.drv_cb.transfer is not legal in this
 # or another expression.
 #    Time: 0 ns  Iteration: 0  Region: /apb_package File: apb_package.sv
-# ** Warning: (vsim-8441) apb_driver.sv(40): Clocking block output vif.drv_cb.wdata_in is not legal in this
+# ** Warning: (vsim-8441) apb_driver.sv(41): Clocking block output vif.drv_cb.wdata_in is not legal in this
 # or another expression.
 #    Time: 0 ns  Iteration: 0  Region: /apb_package File: apb_package.sv
-# ** Warning: (vsim-8441) apb_driver.sv(44): Clocking block output vif.drv_cb.write_read is not legal in this
+# ** Warning: (vsim-8441) apb_driver.sv(45): Clocking block output vif.drv_cb.write_read is not legal in this
 # or another expression.
 #    Time: 0 ns  Iteration: 0  Region: /apb_package File: apb_package.sv
-# ** Warning: (vsim-8441) apb_driver.sv(45): Clocking block output vif.drv_cb.pslverr is not legal in this
+# ** Warning: (vsim-8441) apb_driver.sv(46): Clocking block output vif.drv_cb.pslverr is not legal in this
 # or another expression.
 #    Time: 0 ns  Iteration: 0  Region: /apb_package File: apb_package.sv
-# ** Warning: (vsim-8441) apb_driver.sv(42): Clocking block output vif.drv_cb.pready is not legal in this
+# ** Warning: (vsim-8441) apb_driver.sv(43): Clocking block output vif.drv_cb.pready is not legal in this
 # or another expression.
 #    Time: 0 ns  Iteration: 0  Region: /apb_package File: apb_package.sv
-# ** Warning: (vsim-8441) apb_driver.sv(39): Clocking block output vif.drv_cb.prdata is not legal in this
+# ** Warning: (vsim-8441) apb_driver.sv(40): Clocking block output vif.drv_cb.prdata is not legal in this
 # or another expression.
 #    Time: 0 ns  Iteration: 0  Region: /apb_package File: apb_package.sv
-# ** Warning: (vsim-8441) apb_driver.sv(41): Clocking block output vif.drv_cb.strb_in is not legal in this
+# ** Warning: (vsim-8441) apb_driver.sv(42): Clocking block output vif.drv_cb.strb_in is not legal in this
 # or another expression.
 #    Time: 0 ns  Iteration: 0  Region: /apb_package File: apb_package.sv
-# ** Warning: (vsim-8441) apb_driver.sv(40): Clocking block output vif.drv_cb.wdata_in is not legal in this
+# ** Warning: (vsim-8441) apb_driver.sv(41): Clocking block output vif.drv_cb.wdata_in is not legal in this
 # or another expression.
 #    Time: 0 ns  Iteration: 0  Region: /apb_package File: apb_package.sv
-# ** Warning: (vsim-8441) apb_driver.sv(46): Clocking block output vif.drv_cb.addr_in is not legal in this
+# ** Warning: (vsim-8441) apb_driver.sv(47): Clocking block output vif.drv_cb.addr_in is not legal in this
 # or another expression.
 #    Time: 0 ns  Iteration: 0  Region: /apb_package File: apb_package.sv
-# ** Warning: (vsim-8441) apb_driver.sv(44): Clocking block output vif.drv_cb.write_read is not legal in this
+# ** Warning: (vsim-8441) apb_driver.sv(45): Clocking block output vif.drv_cb.write_read is not legal in this
 # or another expression.
 #    Time: 0 ns  Iteration: 0  Region: /apb_package File: apb_package.sv
-# ** Warning: (vsim-8441) apb_driver.sv(43): Clocking block output vif.drv_cb.transfer is not legal in this
+# ** Warning: (vsim-8441) apb_driver.sv(44): Clocking block output vif.drv_cb.transfer is not legal in this
 # or another expression.
 #    Time: 0 ns  Iteration: 0  Region: /apb_package File: apb_package.sv
-# ** Warning: (vsim-8441) apb_driver.sv(46): Clocking block output vif.drv_cb.addr_in is not legal in this
+# ** Warning: (vsim-8441) apb_driver.sv(47): Clocking block output vif.drv_cb.addr_in is not legal in this
 # or another expression.
 #    Time: 0 ns  Iteration: 0  Region: /apb_package File: apb_package.sv
-# ** Warning: (vsim-8441) apb_driver.sv(45): Clocking block output vif.drv_cb.pslverr is not legal in this
+# ** Warning: (vsim-8441) apb_driver.sv(46): Clocking block output vif.drv_cb.pslverr is not legal in this
 # or another expression.
 #    Time: 0 ns  Iteration: 0  Region: /apb_package File: apb_package.sv
-# ** Warning: (vsim-8441) apb_driver.sv(44): Clocking block output vif.drv_cb.write_read is not legal in this
+# ** Warning: (vsim-8441) apb_driver.sv(45): Clocking block output vif.drv_cb.write_read is not legal in this
 # or another expression.
 #    Time: 0 ns  Iteration: 0  Region: /apb_package File: apb_package.sv
-# ** Warning: (vsim-8441) apb_driver.sv(43): Clocking block output vif.drv_cb.transfer is not legal in this
+# ** Warning: (vsim-8441) apb_driver.sv(44): Clocking block output vif.drv_cb.transfer is not legal in this
 # or another expression.
 #    Time: 0 ns  Iteration: 0  Region: /apb_package File: apb_package.sv
-# ** Warning: (vsim-8441) apb_driver.sv(42): Clocking block output vif.drv_cb.pready is not legal in this
+# ** Warning: (vsim-8441) apb_driver.sv(43): Clocking block output vif.drv_cb.pready is not legal in this
 # or another expression.
 #    Time: 0 ns  Iteration: 0  Region: /apb_package File: apb_package.sv
-# ** Warning: (vsim-8441) apb_driver.sv(41): Clocking block output vif.drv_cb.strb_in is not legal in this
+# ** Warning: (vsim-8441) apb_driver.sv(42): Clocking block output vif.drv_cb.strb_in is not legal in this
 # or another expression.
 #    Time: 0 ns  Iteration: 0  Region: /apb_package File: apb_package.sv
-# ** Warning: (vsim-8441) apb_driver.sv(40): Clocking block output vif.drv_cb.wdata_in is not legal in this
+# ** Warning: (vsim-8441) apb_driver.sv(41): Clocking block output vif.drv_cb.wdata_in is not legal in this
 # or another expression.
 #    Time: 0 ns  Iteration: 0  Region: /apb_package File: apb_package.sv
-# ** Warning: (vsim-8441) apb_driver.sv(39): Clocking block output vif.drv_cb.prdata is not legal in this
+# ** Warning: (vsim-8441) apb_driver.sv(40): Clocking block output vif.drv_cb.prdata is not legal in this
 # or another expression.
 #    Time: 0 ns  Iteration: 0  Region: /apb_package File: apb_package.sv
 # coverage save -onexit -assert -directive -cvg -codeAll apb.ucdb
 #  run -all
-# ** Warning: (vsim-3881) apb_driver.sv(10): Sign-and-Width conversion applied in bin 'high' for Coverpoint 'prdata_cp'. Value '-2147483648' changed to '0 (minimum)' value.
+# ** Warning: (vsim-3881) apb_driver.sv(11): Sign-and-Width conversion applied in bin 'high' for Coverpoint 'prdata_cp'. Value '-2147483648' changed to '0 (minimum)' value.
 #    Time: 0 ns  Iteration: 0  Instance: /top
-# ** Warning: (vsim-3881) apb_driver.sv(10): Sign-and-Width conversion applied in bin 'high' for Coverpoint 'prdata_cp'. Value '-1' changed to '0 (minimum)' value.
+# ** Warning: (vsim-3881) apb_driver.sv(11): Sign-and-Width conversion applied in bin 'high' for Coverpoint 'prdata_cp'. Value '-1' changed to '0 (minimum)' value.
 #    Time: 0 ns  Iteration: 0  Instance: /top
-# ** Warning: (vsim-8475) apb_driver.sv(10): The invalid value range [-2147483648 : -1] is found in bin 'high' of Coverpoint 'prdata_cp'. It will be ignored.
+# ** Warning: (vsim-8475) apb_driver.sv(11): The invalid value range [-2147483648 : -1] is found in bin 'high' of Coverpoint 'prdata_cp'. It will be ignored.
 #    Time: 0 ns  Iteration: 0  Instance: /top
 # ** Warning: (vsim-8549) After dropping the illegal, ignore or invalid values, the values list associated with scalar bin 'high' in Coverpoint 'prdata_cp' of Covergroup instance '\/apb_package::apb_driver::dr_cg ' has converged to empty list. The bin will be taken out of coverage calculation.
 #    Time: 0 ns  Iteration: 0  Instance: /top
-# ** Warning: (vsim-3881) apb_driver.sv(16): Sign-and-Width conversion applied in bin 'low' for Coverpoint 'addr_in_cp'. Value '2147483647' changed to '255 (maximum)' value.
+# ** Warning: (vsim-3881) apb_driver.sv(17): Sign-and-Width conversion applied in bin 'low' for Coverpoint 'addr_in_cp'. Value '2147483647' changed to '255 (maximum)' value.
 #    Time: 0 ns  Iteration: 0  Instance: /top
-# ** Warning: (vsim-3882) apb_driver.sv(16): Out of bounds value range in bin 'low' for Coverpoint 'addr_in_cp' converted to nearest valid bounded range of [0:255].
+# ** Warning: (vsim-3882) apb_driver.sv(17): Out of bounds value range in bin 'low' for Coverpoint 'addr_in_cp' converted to nearest valid bounded range of [0:255].
 #    Time: 0 ns  Iteration: 0  Instance: /top
-# ** Warning: (vsim-3881) apb_driver.sv(17): Sign-and-Width conversion applied in bin 'high' for Coverpoint 'addr_in_cp'. Value '-2147483648' changed to '0 (minimum)' value.
+# ** Warning: (vsim-3881) apb_driver.sv(18): Sign-and-Width conversion applied in bin 'high' for Coverpoint 'addr_in_cp'. Value '-2147483648' changed to '0 (minimum)' value.
 #    Time: 0 ns  Iteration: 0  Instance: /top
-# ** Warning: (vsim-3881) apb_driver.sv(17): Sign-and-Width conversion applied in bin 'high' for Coverpoint 'addr_in_cp'. Value '-1' changed to '0 (minimum)' value.
+# ** Warning: (vsim-3881) apb_driver.sv(18): Sign-and-Width conversion applied in bin 'high' for Coverpoint 'addr_in_cp'. Value '-1' changed to '0 (minimum)' value.
 #    Time: 0 ns  Iteration: 0  Instance: /top
-# ** Warning: (vsim-8475) apb_driver.sv(17): The invalid value range [-2147483648 : -1] is found in bin 'high' of Coverpoint 'addr_in_cp'. It will be ignored.
+# ** Warning: (vsim-8475) apb_driver.sv(18): The invalid value range [-2147483648 : -1] is found in bin 'high' of Coverpoint 'addr_in_cp'. It will be ignored.
 #    Time: 0 ns  Iteration: 0  Instance: /top
 # ** Warning: (vsim-8549) After dropping the illegal, ignore or invalid values, the values list associated with scalar bin 'high' in Coverpoint 'addr_in_cp' of Covergroup instance '\/apb_package::apb_driver::dr_cg ' has converged to empty list. The bin will be taken out of coverage calculation.
 #    Time: 0 ns  Iteration: 0  Instance: /top
@@ -136,85 +136,284 @@
 # ** Warning: (vsim-8549) After dropping the illegal, ignore or invalid values, the values list associated with scalar bin 'high' in Coverpoint 'pwdata_cp' of Covergroup instance '\/apb_package::apb_monitor::mon_cg ' has converged to empty list. The bin will be taken out of coverage calculation.
 #    Time: 0 ns  Iteration: 0  Instance: /top
 # ==========================================================================================
-# DRIVER hit reset@:30
-# MONITOR at time = 50:paddr=0,psel=0,penable=0,pwrite=0,transfer_done=0,pwdata=0,rdata_out=0,pstrb=0,error=0
-# INPUT MONITOR @ 50
-# addr=0 transfer=0 write=0  wdata=0 strb=0 pready=0 prdata=0 pslverr=0
-# DATA MATCH SUCCESSFUL. MATCH count = 1
-# S==========================================================================================
-# SCOREBOARD:matches = 1 , misses:0
-# ==========================================================================================
-# DRIVER has driven the data to DUT @:130
-# DRIVER @ 130 : transfer=1 write_read=0 addr_in=52 wdata_in=903d912b strb_in=111 prdata=ab3fb39a pready=1 pslverr=1
+# DRIVER has driven the data to DUT @:50
+# DRIVER @ 50 : transfer=1 write_read=1 addr_in=62 wdata_in=19a261ba strb_in=100 prdata=d98fafbf pready=1 pslverr=0
 # DRIVER:INPUT FUNCTIONAL COVERAGE = 53
-# MONITOR at time = 170:paddr=52,psel=1,penable=1,pwrite=0,transfer_done=0,pwdata=0,rdata_out=0,pstrb=0,error=0
-# INPUT MONITOR @ 170
-# addr=52 transfer=1 write=0  wdata=903d912b strb=111 pready=1 prdata=ab3fb39a pslverr=1
-# DATA FAILED. MISS count = 1
-# S==========================================================================================
-# SCOREBOARD:matches = 1 , misses:1
+# OUTPUT MONITOR (SETUP) @ 70 : paddr=0 psel=1 penable=0 pwrite=0 pwdata=0 pstrb=0
+# OUTPUT MONITOR (ACCESS) @ 90 : paddr=62 psel=1 penable=1 pwrite=1 pwdata=19a261ba pstrb=100
+# ==========================================================================================
+# DRIVER has driven the data to DUT @:110
+# DRIVER @ 110 : transfer=1 write_read=0 addr_in=52 wdata_in=903d912b strb_in=111 prdata=ab3fb39a pready=1 pslverr=1
+# DRIVER:INPUT FUNCTIONAL COVERAGE = 66
+# OUTPUT MONITOR (IDLE) @ 110 : paddr=62 transfer_done=1 error=0
+# SETUP PASS
+# ACCESS PASS
+# IDLE PASS
+# -----------------------------------------------
+# Transaction 1
+# Driver Addr  : 62
+# Monitor Addr : 62
+# Driver Data  : 19a261ba
+# Monitor Data : 19a261ba
+# Driver Strb  : 0100
+# Monitor Strb : 0100
+# -----------------------------------------------
+# OUTPUT MONITOR (SETUP) @ 130 : paddr=62 psel=1 penable=0 pwrite=1 pwdata=19a261ba pstrb=100
+# OUTPUT MONITOR (ACCESS) @ 150 : paddr=52 psel=1 penable=1 pwrite=0 pwdata=0 pstrb=0
+# ==========================================================================================
+# DRIVER has driven the data to DUT @:170
+# DRIVER @ 170 : transfer=1 write_read=0 addr_in=1a wdata_in=78eb517b strb_in=1000 prdata=e17bc742 pready=0 pslverr=0
+# DRIVER:INPUT FUNCTIONAL COVERAGE = 75
+# OUTPUT MONITOR (IDLE) @ 170 : paddr=52 transfer_done=1 error=1
+# SETUP PASS
+# ACCESS FAIL
+# IDLE FAIL
+# -----------------------------------------------
+# Transaction 2
+# Driver Addr  : 52
+# Monitor Addr : 52
+# Driver Data  : 903d912b
+# Monitor Data : 00000000
+# Driver Strb  : 0111
+# Monitor Strb : 0000
+# -----------------------------------------------
+# OUTPUT MONITOR (SETUP) @ 190 : paddr=52 psel=1 penable=0 pwrite=0 pwdata=0 pstrb=0
+# OUTPUT MONITOR (ACCESS) @ 210 : paddr=1a psel=1 penable=1 pwrite=0 pwdata=0 pstrb=0
 # ==========================================================================================
 # DRIVER has driven the data to DUT @:230
-# DRIVER @ 230 : transfer=1 write_read=0 addr_in=1a wdata_in=78eb517b strb_in=1000 prdata=e17bc742 pready=1 pslverr=0
-# DRIVER:INPUT FUNCTIONAL COVERAGE = 59
-# MONITOR at time = 290:paddr=1a,psel=1,penable=1,pwrite=0,transfer_done=0,pwdata=0,rdata_out=e17bc742,pstrb=0,error=0
-# INPUT MONITOR @ 290
-# addr=1a transfer=1 write=0  wdata=78eb517b strb=1000 pready=1 prdata=e17bc742 pslverr=0
-# DATA FAILED. MISS count = 2
-# S==========================================================================================
-# SCOREBOARD:matches = 1 , misses:2
+# DRIVER @ 230 : transfer=1 write_read=1 addr_in=98 wdata_in=16416385 strb_in=1100 prdata=9559b154 pready=1 pslverr=0
+# DRIVER:INPUT FUNCTIONAL COVERAGE = 75
+# OUTPUT MONITOR (IDLE) @ 250 : paddr=1a transfer_done=1 error=0
+# SETUP PASS
+# ACCESS FAIL
+# IDLE FAIL
+# -----------------------------------------------
+# Transaction 3
+# Driver Addr  : 1a
+# Monitor Addr : 1a
+# Driver Data  : 78eb517b
+# Monitor Data : 00000000
+# Driver Strb  : 1000
+# Monitor Strb : 0000
+# -----------------------------------------------
+# OUTPUT MONITOR (SETUP) @ 270 : paddr=1a psel=1 penable=0 pwrite=0 pwdata=0 pstrb=0
 # ==========================================================================================
-# DRIVER has driven the data to DUT @:330
-# DRIVER @ 330 : transfer=1 write_read=1 addr_in=98 wdata_in=16416385 strb_in=1100 prdata=9559b154 pready=1 pslverr=0
-# DRIVER:INPUT FUNCTIONAL COVERAGE = 66
-# MONITOR at time = 410:paddr=98,psel=1,penable=1,pwrite=1,transfer_done=0,pwdata=16416385,rdata_out=9559b154,pstrb=12,error=0
-# INPUT MONITOR @ 410
-# addr=98 transfer=1 write=1  wdata=16416385 strb=1100 pready=1 prdata=9559b154 pslverr=0
-# DATA FAILED. MISS count = 3
-# S==========================================================================================
-# SCOREBOARD:matches = 1 , misses:3
+# DRIVER has driven the data to DUT @:290
+# DRIVER @ 290 : transfer=1 write_read=1 addr_in=eb wdata_in=659b78f4 strb_in=1110 prdata=2d714fc8 pready=1 pslverr=0
+# DRIVER:INPUT FUNCTIONAL COVERAGE = 88
+# OUTPUT MONITOR (ACCESS) @ 290 : paddr=98 psel=1 penable=1 pwrite=1 pwdata=16416385 pstrb=1100
+# OUTPUT MONITOR (IDLE) @ 310 : paddr=98 transfer_done=1 error=0
+# SETUP PASS
+# ACCESS PASS
+# IDLE PASS
+# -----------------------------------------------
+# Transaction 4
+# Driver Addr  : 98
+# Monitor Addr : 98
+# Driver Data  : 16416385
+# Monitor Data : 16416385
+# Driver Strb  : 1100
+# Monitor Strb : 1100
+# -----------------------------------------------
+# OUTPUT MONITOR (SETUP) @ 330 : paddr=98 psel=1 penable=0 pwrite=1 pwdata=16416385 pstrb=1100
 # ==========================================================================================
-# DRIVER has driven the data to DUT @:430
-# DRIVER @ 430 : transfer=1 write_read=1 addr_in=eb wdata_in=659b78f4 strb_in=1110 prdata=2d714fc8 pready=1 pslverr=0
-# DRIVER:INPUT FUNCTIONAL COVERAGE = 78
+# DRIVER has driven the data to DUT @:350
+# DRIVER @ 350 : transfer=1 write_read=0 addr_in=6c wdata_in=1371af59 strb_in=1010 prdata=decb92ad pready=0 pslverr=0
+# DRIVER:INPUT FUNCTIONAL COVERAGE = 88
+# OUTPUT MONITOR (ACCESS) @ 350 : paddr=eb psel=1 penable=1 pwrite=1 pwdata=659b78f4 pstrb=1110
+# ==========================================================================================
+# DRIVER has driven the data to DUT @:410
+# DRIVER @ 410 : transfer=1 write_read=1 addr_in=be wdata_in=4f615c87 strb_in=1111 prdata=d2f08c5a pready=1 pslverr=1
+# DRIVER:INPUT FUNCTIONAL COVERAGE = 88
+# OUTPUT MONITOR (IDLE) @ 430 : paddr=eb transfer_done=1 error=1
+# SETUP PASS
+# ACCESS PASS
+# IDLE PASS
+# -----------------------------------------------
+# Transaction 5
+# Driver Addr  : eb
+# Monitor Addr : eb
+# Driver Data  : 659b78f4
+# Monitor Data : 659b78f4
+# Driver Strb  : 1110
+# Monitor Strb : 1110
+# -----------------------------------------------
+# OUTPUT MONITOR (SETUP) @ 450 : paddr=eb psel=1 penable=0 pwrite=1 pwdata=659b78f4 pstrb=1110
+# ==========================================================================================
+# DRIVER has driven the data to DUT @:470
+# DRIVER @ 470 : transfer=1 write_read=0 addr_in=8f wdata_in=90e68ee6 strb_in=1101 prdata=83de67e1 pready=1 pslverr=0
+# DRIVER:INPUT FUNCTIONAL COVERAGE = 88
+# OUTPUT MONITOR (ACCESS) @ 470 : paddr=be psel=1 penable=1 pwrite=1 pwdata=4f615c87 pstrb=1111
+# OUTPUT MONITOR (IDLE) @ 490 : paddr=be transfer_done=1 error=0
+# SETUP PASS
+# ACCESS FAIL
+# IDLE FAIL
+# -----------------------------------------------
+# Transaction 6
+# Driver Addr  : 6c
+# Monitor Addr : be
+# Driver Data  : 1371af59
+# Monitor Data : 4f615c87
+# Driver Strb  : 1010
+# Monitor Strb : 1111
+# -----------------------------------------------
+# OUTPUT MONITOR (SETUP) @ 510 : paddr=be psel=1 penable=0 pwrite=1 pwdata=4f615c87 pstrb=1111
 # ==========================================================================================
 # DRIVER has driven the data to DUT @:530
-# DRIVER @ 530 : transfer=1 write_read=0 addr_in=6c wdata_in=1371af59 strb_in=1010 prdata=decb92ad pready=1 pslverr=0
-# DRIVER:INPUT FUNCTIONAL COVERAGE = 78
-# MONITOR at time = 530:paddr=eb,psel=1,penable=1,pwrite=1,transfer_done=0,pwdata=659b78f4,rdata_out=9559b154,pstrb=14,error=0
-# INPUT MONITOR @ 530
-# addr=eb transfer=1 write=1  wdata=659b78f4 strb=1110 pready=1 prdata=2d714fc8 pslverr=0
-# DATA FAILED. MISS count = 4
-# S==========================================================================================
-# SCOREBOARD:matches = 1 , misses:4
+# DRIVER @ 530 : transfer=1 write_read=1 addr_in=98 wdata_in=8fc888b5 strb_in=101 prdata=c39e629e pready=0 pslverr=0
+# DRIVER:INPUT FUNCTIONAL COVERAGE = 88
+# OUTPUT MONITOR (ACCESS) @ 530 : paddr=8f psel=1 penable=1 pwrite=0 pwdata=0 pstrb=0
 # ==========================================================================================
-# DRIVER has driven the data to DUT @:630
-# DRIVER @ 630 : transfer=1 write_read=1 addr_in=be wdata_in=4f615c87 strb_in=1111 prdata=d2f08c5a pready=1 pslverr=1
-# DRIVER:INPUT FUNCTIONAL COVERAGE = 78
-# MONITOR at time = 650:paddr=6c,psel=1,penable=1,pwrite=0,transfer_done=0,pwdata=0,rdata_out=decb92ad,pstrb=0,error=0
-# INPUT MONITOR @ 650
-# addr=be transfer=1 write=1  wdata=4f615c87 strb=1111 pready=1 prdata=d2f08c5a pslverr=1
-# DATA FAILED. MISS count = 5
-# S==========================================================================================
-# SCOREBOARD:matches = 1 , misses:5
+# DRIVER has driven the data to DUT @:590
+# DRIVER @ 590 : transfer=1 write_read=0 addr_in=6d wdata_in=374266da strb_in=1010 prdata=6741d96d pready=0 pslverr=1
+# DRIVER:INPUT FUNCTIONAL COVERAGE = 88
 # ==========================================================================================
-# DRIVER has driven the data to DUT @:730
-# DRIVER @ 730 : transfer=1 write_read=0 addr_in=8f wdata_in=90e68ee6 strb_in=1101 prdata=83de67e1 pready=1 pslverr=0
-# DRIVER:INPUT FUNCTIONAL COVERAGE = 78
-# MONITOR at time = 770:paddr=8f,psel=1,penable=1,pwrite=0,transfer_done=0,pwdata=0,rdata_out=d2f08c5a,pstrb=0,error=0
-# INPUT MONITOR @ 770
-# addr=8f transfer=1 write=0  wdata=90e68ee6 strb=1101 pready=1 prdata=83de67e1 pslverr=0
-# DATA FAILED. MISS count = 6
-# S==========================================================================================
-# SCOREBOARD:matches = 1 , misses:6
-# MONITOR at time = 890:paddr=8f,psel=1,penable=1,pwrite=0,transfer_done=0,pwdata=0,rdata_out=83de67e1,pstrb=0,error=0
-# INPUT MONITOR @ 890
-# addr=8f transfer=1 write=0  wdata=90e68ee6 strb=1101 pready=1 prdata=83de67e1 pslverr=0
-# DATA FAILED. MISS count = 7
-# S==========================================================================================
-# SCOREBOARD:matches = 1 , misses:7
-# ** Note: $finish    : apb_top.sv(30)
-#    Time: 1010 ns  Iteration: 3  Instance: /top
-# Saving coverage database on exit...
-# End time: 15:50:02 on Jul 22,2026, Elapsed time: 0:00:02
-# Errors: 0, Warnings: 44
+# DRIVER has driven the data to DUT @:650
+# DRIVER @ 650 : transfer=1 write_read=0 addr_in=61 wdata_in=de0972a strb_in=1000 prdata=7cc333b1 pready=0 pslverr=1
+# DRIVER:INPUT FUNCTIONAL COVERAGE = 88
+# ==========================================================================================
+# DRIVER has driven the data to DUT @:710
+# DRIVER @ 710 : transfer=1 write_read=1 addr_in=ed wdata_in=d9f45454 strb_in=110 prdata=9354fae7 pready=1 pslverr=1
+# DRIVER:INPUT FUNCTIONAL COVERAGE = 88
+# OUTPUT MONITOR (IDLE) @ 730 : paddr=8f transfer_done=1 error=1
+# SETUP PASS
+# ACCESS FAIL
+# IDLE FAIL
+# -----------------------------------------------
+# Transaction 7
+# Driver Addr  : be
+# Monitor Addr : 8f
+# Driver Data  : 4f615c87
+# Monitor Data : 00000000
+# Driver Strb  : 1111
+# Monitor Strb : 0000
+# -----------------------------------------------
+# OUTPUT MONITOR (SETUP) @ 750 : paddr=8f psel=1 penable=0 pwrite=0 pwdata=0 pstrb=0
+# ==========================================================================================
+# DRIVER has driven the data to DUT @:770
+# DRIVER @ 770 : transfer=1 write_read=1 addr_in=81 wdata_in=54195b1c strb_in=110 prdata=6a546d2e pready=0 pslverr=0
+# DRIVER:INPUT FUNCTIONAL COVERAGE = 88
+# OUTPUT MONITOR (ACCESS) @ 770 : paddr=ed psel=1 penable=1 pwrite=1 pwdata=d9f45454 pstrb=110
+# ==========================================================================================
+# DRIVER has driven the data to DUT @:830
+# DRIVER @ 830 : transfer=1 write_read=1 addr_in=7 wdata_in=32574836 strb_in=1000 prdata=5c83464b pready=0 pslverr=0
+# DRIVER:INPUT FUNCTIONAL COVERAGE = 88
+# ==========================================================================================
+# DRIVER has driven the data to DUT @:890
+# DRIVER @ 890 : transfer=1 write_read=1 addr_in=93 wdata_in=1d9b795f strb_in=1011 prdata=bc536901 pready=0 pslverr=0
+# DRIVER:INPUT FUNCTIONAL COVERAGE = 88
+# ==========================================================================================
+# DRIVER has driven the data to DUT @:950
+# DRIVER @ 950 : transfer=1 write_read=0 addr_in=f wdata_in=edd95c0 strb_in=1001 prdata=d8a76c57 pready=0 pslverr=1
+# DRIVER:INPUT FUNCTIONAL COVERAGE = 88
+# ==========================================================================================
+# DRIVER has driven the data to DUT @:1010
+# DRIVER @ 1010 : transfer=1 write_read=0 addr_in=83 wdata_in=ece8c28b strb_in=1 prdata=c61638b8 pready=1 pslverr=0
+# DRIVER:INPUT FUNCTIONAL COVERAGE = 88
+# OUTPUT MONITOR (IDLE) @ 1030 : paddr=ed transfer_done=1 error=0
+# SETUP PASS
+# ACCESS FAIL
+# IDLE FAIL
+# -----------------------------------------------
+# Transaction 8
+# Driver Addr  : 8f
+# Monitor Addr : ed
+# Driver Data  : 90e68ee6
+# Monitor Data : d9f45454
+# Driver Strb  : 1101
+# Monitor Strb : 0110
+# -----------------------------------------------
+# OUTPUT MONITOR (SETUP) @ 1050 : paddr=ed psel=1 penable=0 pwrite=1 pwdata=d9f45454 pstrb=110
+# ==========================================================================================
+# DRIVER has driven the data to DUT @:1070
+# DRIVER @ 1070 : transfer=1 write_read=0 addr_in=29 wdata_in=fb681689 strb_in=1010 prdata=18d88275 pready=0 pslverr=1
+# DRIVER:INPUT FUNCTIONAL COVERAGE = 88
+# OUTPUT MONITOR (ACCESS) @ 1070 : paddr=83 psel=1 penable=1 pwrite=0 pwdata=0 pstrb=0
+# ==========================================================================================
+# DRIVER has driven the data to DUT @:1130
+# DRIVER @ 1130 : transfer=1 write_read=1 addr_in=62 wdata_in=77d81da4 strb_in=1101 prdata=4c054488 pready=1 pslverr=1
+# DRIVER:INPUT FUNCTIONAL COVERAGE = 88
+# OUTPUT MONITOR (IDLE) @ 1150 : paddr=83 transfer_done=1 error=1
+# SETUP PASS
+# ACCESS FAIL
+# IDLE FAIL
+# -----------------------------------------------
+# Transaction 9
+# Driver Addr  : 98
+# Monitor Addr : 83
+# Driver Data  : 8fc888b5
+# Monitor Data : 00000000
+# Driver Strb  : 0101
+# Monitor Strb : 0000
+# -----------------------------------------------
+# OUTPUT MONITOR (SETUP) @ 1170 : paddr=83 psel=1 penable=0 pwrite=0 pwdata=0 pstrb=0
+# ==========================================================================================
+# DRIVER has driven the data to DUT @:1190
+# DRIVER @ 1190 : transfer=1 write_read=0 addr_in=1a wdata_in=984a712 strb_in=1010 prdata=bfc17e92 pready=1 pslverr=1
+# DRIVER:INPUT FUNCTIONAL COVERAGE = 88
+# OUTPUT MONITOR (ACCESS) @ 1190 : paddr=62 psel=1 penable=1 pwrite=1 pwdata=77d81da4 pstrb=1101
+# OUTPUT MONITOR (IDLE) @ 1210 : paddr=62 transfer_done=1 error=1
+# SETUP PASS
+# ACCESS FAIL
+# IDLE FAIL
+# -----------------------------------------------
+# Transaction 10
+# Driver Addr  : 6d
+# Monitor Addr : 62
+# Driver Data  : 374266da
+# Monitor Data : 77d81da4
+# Driver Strb  : 1010
+# Monitor Strb : 1101
+# -----------------------------------------------
+# OUTPUT MONITOR (SETUP) @ 1230 : paddr=62 psel=1 penable=0 pwrite=1 pwdata=77d81da4 pstrb=1101
+# ==========================================================================================
+# DRIVER has driven the data to DUT @:1250
+# DRIVER @ 1250 : transfer=1 write_read=1 addr_in=c8 wdata_in=3ba06b9f strb_in=11 prdata=415e4f45 pready=0 pslverr=0
+# DRIVER:INPUT FUNCTIONAL COVERAGE = 88
+# OUTPUT MONITOR (ACCESS) @ 1250 : paddr=1a psel=1 penable=1 pwrite=0 pwdata=0 pstrb=0
+# ==========================================================================================
+# DRIVER has driven the data to DUT @:1310
+# DRIVER @ 1310 : transfer=1 write_read=1 addr_in=f0 wdata_in=10e2050c strb_in=1110 prdata=71aac3be pready=1 pslverr=0
+# DRIVER:INPUT FUNCTIONAL COVERAGE = 88
+# OUTPUT MONITOR (IDLE) @ 1330 : paddr=1a transfer_done=1 error=0
+# SETUP PASS
+# ACCESS FAIL
+# IDLE FAIL
+# -----------------------------------------------
+# Transaction 11
+# Driver Addr  : 61
+# Monitor Addr : 1a
+# Driver Data  : 0de0972a
+# Monitor Data : 00000000
+# Driver Strb  : 1000
+# Monitor Strb : 0000
+# -----------------------------------------------
+# OUTPUT MONITOR (SETUP) @ 1350 : paddr=1a psel=1 penable=0 pwrite=0 pwdata=0 pstrb=0
+# ==========================================================================================
+# DRIVER has driven the data to DUT @:1370
+# DRIVER @ 1370 : transfer=1 write_read=0 addr_in=a wdata_in=f70116e2 strb_in=10 prdata=daf2ff9d pready=1 pslverr=0
+# DRIVER:INPUT FUNCTIONAL COVERAGE = 88
+# OUTPUT MONITOR (ACCESS) @ 1370 : paddr=f0 psel=1 penable=1 pwrite=1 pwdata=10e2050c pstrb=1110
+# OUTPUT MONITOR (IDLE) @ 1390 : paddr=f0 transfer_done=1 error=0
+# SETUP PASS
+# ACCESS FAIL
+# IDLE FAIL
+# -----------------------------------------------
+# Transaction 12
+# Driver Addr  : ed
+# Monitor Addr : f0
+# Driver Data  : d9f45454
+# Monitor Data : 10e2050c
+# Driver Strb  : 0110
+# Monitor Strb : 1110
+# -----------------------------------------------
+# OUTPUT MONITOR (SETUP) @ 1410 : paddr=f0 psel=1 penable=0 pwrite=1 pwdata=10e2050c pstrb=1110
+# ==========================================================================================
+# DRIVER has driven the data to DUT @:1430
+# DRIVER @ 1430 : transfer=1 write_read=0 addr_in=9e wdata_in=b3d48298 strb_in=0 prdata=3d4d0793 pready=0 pslverr=0
+# DRIVER:INPUT FUNCTIONAL COVERAGE = 88
+# OUTPUT MONITOR (ACCESS) @ 1430 : paddr=a psel=1 penable=1 pwrite=0 pwdata=0 pstrb=0
+# ==========================================================================================
+# DRIVER has driven the data to DUT @:1490
+# DRIVER @ 1490 : transfer=1 write_read=0 addr_in=71 wdata_in=be057b97 strb_in=1011 prdata=483c8c9e pready=0 pslverr=0
+# DRIVER:INPUT FUNCTIONAL COVERAGE = 88

@@ -19,7 +19,7 @@ endclocking
 
 clocking mon_cb @(posedge pclk);
 default input #0 output #0;
-input paddr,psel,penable,pwrite,transfer_done,error,pwdata,rdata_out,pstrb;
+input transfer,paddr,psel,penable,pwrite,transfer_done,error,pwdata,rdata_out,pstrb;
 endclocking
 
 clocking in_mon_cb @(posedge pclk);

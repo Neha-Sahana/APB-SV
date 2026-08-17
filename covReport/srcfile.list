@@ -2,7 +2,6 @@ apb_driver.sv
 apb_env.sv
 apb_generator.sv
 apb_if.sv
-apb_inp_monitor.sv
 apb_master.sv
 apb_monitor.sv
 apb_package.sv

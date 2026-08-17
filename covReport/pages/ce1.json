@@ -1,13 +1,13 @@
 var g_data = {
 c5:[{dummy:0}
-,{anchor:'cvg196',cr:'c',items:[{s:'3',x:'FC',z:'((state == 0) && transfer)',c:'G',p:'100.00',d:'0',F:'1'}
+,{anchor:'cvg196',items:[{s:'3',x:'FC',z:'((state == 0) && transfer)',c:'Y',p:'50.00',d:'0',F:'1'}
 ,{}
 ,{z:'(state == 0)',c:'g',r:'',i:''}
-,{z:'transfer',c:'g',r:'',i:''}
+,{z:'transfer',c:'r',r:'\'_0\' not hit',i:'Hit \'_0\''}
 ,{}
 ,{n:'1',z:'(state == 0)_0',h1:'1',t:'c',c1:'-'}
 ,{n:'2',z:'(state == 0)_1',h1:'1',t:'c',c1:'transfer'}
-,{n:'3',z:'transfer_0',h1:'1',t:'c',c1:'(state == 0)'}
+,{n:'3',z:'transfer_0',h1:'0',t:'c',c1:'(state == 0)'}
 ,{n:'4',z:'transfer_1',h1:'1',t:'c',c1:'(state == 0)'}
 ]}
 ,{anchor:'cvg198',cr:'c',items:[{s:'3',x:'FC',z:'(((state == 3) && PREADY) && ~write_read_reg)',c:'G',p:'100.00',d:'0',F:'1'}
@@ -48,14 +48,14 @@ c5:[{dummy:0}
 ]}
 ],
 c181:[{dummy:0}
-,{anchor:'cvg196',cr:'c',items:[{s:'3',x:'FC',z:'((state == 0) && transfer)',c:'G',p:'100.00',d:'0',F:'1'}
+,{anchor:'cvg196',items:[{s:'3',x:'FC',z:'((state == 0) && transfer)',c:'Y',p:'50.00',d:'0',F:'1'}
 ,{}
 ,{z:'(state == 0)',c:'g',r:'',i:''}
-,{z:'transfer',c:'g',r:'',i:''}
+,{z:'transfer',c:'r',r:'\'_0\' not hit',i:'Hit \'_0\''}
 ,{}
 ,{n:'1',z:'(state == 0)_0',h1:'1',t:'c',c1:'-'}
 ,{n:'2',z:'(state == 0)_1',h1:'1',t:'c',c1:'transfer'}
-,{n:'3',z:'transfer_0',h1:'1',t:'c',c1:'(state == 0)'}
+,{n:'3',z:'transfer_0',h1:'0',t:'c',c1:'(state == 0)'}
 ,{n:'4',z:'transfer_1',h1:'1',t:'c',c1:'(state == 0)'}
 ]}
 ,{anchor:'cvg198',cr:'c',items:[{s:'3',x:'FC',z:'(((state == 3) && PREADY) && ~write_read_reg)',c:'G',p:'100.00',d:'0',F:'1'}
@@ -95,78 +95,116 @@ c181:[{dummy:0}
 ,{n:'6',z:'PSLVERR_1',h1:'1',t:'c',c1:'((state == 3) && PREADY)'}
 ]}
 ],
-c472:[{dummy:0}
-,{anchor:'cvg477',cr:'m',items:[{s:'3',x:'FC',z:'((this.mon_in2scb_trans.addr_in == this.mon2scb_trans.paddr) && (this.mon_in2scb_trans.wdata_in == this.mon2scb_trans.pwdata) && (this.mon_in2scb_trans.strb_in == this.mon2scb_trans.pstrb) && (this.mon_in2scb_trans.pslverr == this.mon2scb_trans.error) && (this.mon_in2scb_trans.pready == this.mon2scb_trans.transfer_done))',c:'R',p:'0.00',d:'0',F:'1'}
+c469:[{dummy:0}
+,{anchor:'cvg474',cr:'m',items:[{s:'3',x:'FC',z:'((this.mon_trans[0].psel == 1) && (this.mon_trans[0].penable == 0))',c:'R',p:'0.00',d:'0',F:'1'}
 ,{}
-,{z:'(this.mon_in2scb_trans.addr_in == this.mon2scb_trans.paddr)',c:'r',r:'\'_1\' not hit',i:'Hit \'_1\''}
-,{z:'(this.mon_in2scb_trans.wdata_in == this.mon2scb_trans.pwdata)',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
-,{z:'(this.mon_in2scb_trans.strb_in == this.mon2scb_trans.pstrb)',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
-,{z:'(this.mon_in2scb_trans.pslverr == this.mon2scb_trans.error)',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
-,{z:'(this.mon_in2scb_trans.pready == this.mon2scb_trans.transfer_done)',c:'r',r:'\'_1\' not hit',i:'Hit \'_1\''}
+,{z:'(this.mon_trans[0].psel == 1)',c:'r',r:'\'_0\' not hit',i:'Hit \'_0\''}
+,{z:'(this.mon_trans[0].penable == 0)',c:'r',r:'\'_0\' not hit',i:'Hit \'_0\''}
 ,{}
-,{n:'1',z:'(this.mon_in2scb_trans.addr_in == this.mon2scb_trans.paddr)_0',h1:'1',t:'c',c1:'-'}
-,{n:'2',z:'(this.mon_in2scb_trans.addr_in == this.mon2scb_trans.paddr)_1',h1:'0',t:'c',c1:'((this.mon_in2scb_trans.wdata_in == this.mon2scb_trans.pwdata) && ((this.mon_in2scb_trans.strb_in == this.mon2scb_trans.pstrb) && ((this.mon_in2scb_trans.pslverr == this.mon2scb_trans.error) && (this.mon_in2scb_trans.pready == this.mon2scb_trans.transfer_done))))'}
-,{n:'3',z:'(this.mon_in2scb_trans.wdata_in == this.mon2scb_trans.pwdata)_0',h1:'0',t:'c',c1:'(this.mon_in2scb_trans.addr_in == this.mon2scb_trans.paddr)'}
-,{n:'4',z:'(this.mon_in2scb_trans.wdata_in == this.mon2scb_trans.pwdata)_1',h1:'0',t:'c',c1:'((this.mon_in2scb_trans.addr_in == this.mon2scb_trans.paddr) && ((this.mon_in2scb_trans.strb_in == this.mon2scb_trans.pstrb) && ((this.mon_in2scb_trans.pslverr == this.mon2scb_trans.error) && (this.mon_in2scb_trans.pready == this.mon2scb_trans.transfer_done))))'}
-,{n:'5',z:'(this.mon_in2scb_trans.strb_in == this.mon2scb_trans.pstrb)_0',h1:'0',t:'c',c1:'((this.mon_in2scb_trans.addr_in == this.mon2scb_trans.paddr) && (this.mon_in2scb_trans.wdata_in == this.mon2scb_trans.pwdata))'}
-,{n:'6',z:'(this.mon_in2scb_trans.strb_in == this.mon2scb_trans.pstrb)_1',h1:'0',t:'c',c1:'((this.mon_in2scb_trans.addr_in == this.mon2scb_trans.paddr) && (this.mon_in2scb_trans.wdata_in == this.mon2scb_trans.pwdata) && ((this.mon_in2scb_trans.pslverr == this.mon2scb_trans.error) && (this.mon_in2scb_trans.pready == this.mon2scb_trans.transfer_done)))'}
-,{n:'7',z:'(this.mon_in2scb_trans.pslverr == this.mon2scb_trans.error)_0',h1:'0',t:'c',c1:'((this.mon_in2scb_trans.addr_in == this.mon2scb_trans.paddr) && (this.mon_in2scb_trans.wdata_in == this.mon2scb_trans.pwdata) && (this.mon_in2scb_trans.strb_in == this.mon2scb_trans.pstrb))'}
-,{n:'8',z:'(this.mon_in2scb_trans.pslverr == this.mon2scb_trans.error)_1',h1:'0',t:'c',c1:'((this.mon_in2scb_trans.addr_in == this.mon2scb_trans.paddr) && (this.mon_in2scb_trans.wdata_in == this.mon2scb_trans.pwdata) && (this.mon_in2scb_trans.strb_in == this.mon2scb_trans.pstrb) && (this.mon_in2scb_trans.pready == this.mon2scb_trans.transfer_done))'}
-,{n:'9',z:'(this.mon_in2scb_trans.pready == this.mon2scb_trans.transfer_done)_0',h1:'1',t:'c',c1:'((this.mon_in2scb_trans.addr_in == this.mon2scb_trans.paddr) && (this.mon_in2scb_trans.wdata_in == this.mon2scb_trans.pwdata) && (this.mon_in2scb_trans.strb_in == this.mon2scb_trans.pstrb) && (this.mon_in2scb_trans.pslverr == this.mon2scb_trans.error))'}
-,{n:'10',z:'(this.mon_in2scb_trans.pready == this.mon2scb_trans.transfer_done)_1',h1:'0',t:'c',c1:'((this.mon_in2scb_trans.addr_in == this.mon2scb_trans.paddr) && (this.mon_in2scb_trans.wdata_in == this.mon2scb_trans.pwdata) && (this.mon_in2scb_trans.strb_in == this.mon2scb_trans.pstrb) && (this.mon_in2scb_trans.pslverr == this.mon2scb_trans.error))'}
+,{n:'1',z:'(this.mon_trans[0].psel == 1)_0',h1:'0',t:'c',c1:'-'}
+,{n:'2',z:'(this.mon_trans[0].psel == 1)_1',h1:'1',t:'c',c1:'(this.mon_trans[0].penable == 0)'}
+,{n:'3',z:'(this.mon_trans[0].penable == 0)_0',h1:'0',t:'c',c1:'(this.mon_trans[0].psel == 1)'}
+,{n:'4',z:'(this.mon_trans[0].penable == 0)_1',h1:'1',t:'c',c1:'(this.mon_trans[0].psel == 1)'}
 ]}
-,{anchor:'cvg479',items:[{s:'3',x:'FC',z:'((this.mon_in2scb_trans.addr_in == this.mon2scb_trans.paddr) && (this.mon_in2scb_trans.prdata == this.mon2scb_trans.rdata_out) && (this.mon_in2scb_trans.pslverr == this.mon2scb_trans.error) && (this.mon_in2scb_trans.pready == this.mon2scb_trans.transfer_done))',c:'Y',p:'50.00',d:'0',F:'1'}
+,{anchor:'cvg476',items:[{s:'3',x:'FC',z:'((this.mon_trans[1].psel == 1) && (this.mon_trans[1].penable == 1) && (this.mon_trans[1].pwrite == this.drv_trans.write_read) && (this.mon_trans[1].paddr == this.drv_trans.addr_in) && (this.mon_trans[1].pwdata == this.drv_trans.wdata_in) && (this.mon_trans[1].pstrb == this.drv_trans.strb_in))',c:'Y',p:'50.00',d:'0',F:'1'}
 ,{}
-,{z:'(this.mon_in2scb_trans.addr_in == this.mon2scb_trans.paddr)',c:'g',r:'',i:''}
-,{z:'(this.mon_in2scb_trans.prdata == this.mon2scb_trans.rdata_out)',c:'g',r:'',i:''}
-,{z:'(this.mon_in2scb_trans.pslverr == this.mon2scb_trans.error)',c:'r',r:'\'_0\' not hit',i:'Hit \'_0\''}
-,{z:'(this.mon_in2scb_trans.pready == this.mon2scb_trans.transfer_done)',c:'r',r:'\'_0\' not hit',i:'Hit \'_0\''}
+,{z:'(this.mon_trans[1].psel == 1)',c:'r',r:'\'_0\' not hit',i:'Hit \'_0\''}
+,{z:'(this.mon_trans[1].penable == 1)',c:'r',r:'\'_0\' not hit',i:'Hit \'_0\''}
+,{z:'(this.mon_trans[1].pwrite == this.drv_trans.write_read)',c:'g',r:'',i:''}
+,{z:'(this.mon_trans[1].paddr == this.drv_trans.addr_in)',c:'g',r:'',i:''}
+,{z:'(this.mon_trans[1].pwdata == this.drv_trans.wdata_in)',c:'g',r:'',i:''}
+,{z:'(this.mon_trans[1].pstrb == this.drv_trans.strb_in)',c:'r',r:'\'_0\' not hit',i:'Hit \'_0\''}
 ,{}
-,{n:'1',z:'(this.mon_in2scb_trans.addr_in == this.mon2scb_trans.paddr)_0',h1:'1',t:'c',c1:'-'}
-,{n:'2',z:'(this.mon_in2scb_trans.addr_in == this.mon2scb_trans.paddr)_1',h1:'1',t:'c',c1:'((this.mon_in2scb_trans.prdata == this.mon2scb_trans.rdata_out) && ((this.mon_in2scb_trans.pslverr == this.mon2scb_trans.error) && (this.mon_in2scb_trans.pready == this.mon2scb_trans.transfer_done)))'}
-,{n:'3',z:'(this.mon_in2scb_trans.prdata == this.mon2scb_trans.rdata_out)_0',h1:'1',t:'c',c1:'(this.mon_in2scb_trans.addr_in == this.mon2scb_trans.paddr)'}
-,{n:'4',z:'(this.mon_in2scb_trans.prdata == this.mon2scb_trans.rdata_out)_1',h1:'1',t:'c',c1:'((this.mon_in2scb_trans.addr_in == this.mon2scb_trans.paddr) && ((this.mon_in2scb_trans.pslverr == this.mon2scb_trans.error) && (this.mon_in2scb_trans.pready == this.mon2scb_trans.transfer_done)))'}
-,{n:'5',z:'(this.mon_in2scb_trans.pslverr == this.mon2scb_trans.error)_0',h1:'0',t:'c',c1:'((this.mon_in2scb_trans.addr_in == this.mon2scb_trans.paddr) && (this.mon_in2scb_trans.prdata == this.mon2scb_trans.rdata_out))'}
-,{n:'6',z:'(this.mon_in2scb_trans.pslverr == this.mon2scb_trans.error)_1',h1:'1',t:'c',c1:'((this.mon_in2scb_trans.addr_in == this.mon2scb_trans.paddr) && (this.mon_in2scb_trans.prdata == this.mon2scb_trans.rdata_out) && (this.mon_in2scb_trans.pready == this.mon2scb_trans.transfer_done))'}
-,{n:'7',z:'(this.mon_in2scb_trans.pready == this.mon2scb_trans.transfer_done)_0',h1:'0',t:'c',c1:'((this.mon_in2scb_trans.addr_in == this.mon2scb_trans.paddr) && (this.mon_in2scb_trans.prdata == this.mon2scb_trans.rdata_out) && (this.mon_in2scb_trans.pslverr == this.mon2scb_trans.error))'}
-,{n:'8',z:'(this.mon_in2scb_trans.pready == this.mon2scb_trans.transfer_done)_1',h1:'1',t:'c',c1:'((this.mon_in2scb_trans.addr_in == this.mon2scb_trans.paddr) && (this.mon_in2scb_trans.prdata == this.mon2scb_trans.rdata_out) && (this.mon_in2scb_trans.pslverr == this.mon2scb_trans.error))'}
+,{n:'1',z:'(this.mon_trans[1].psel == 1)_0',h1:'0',t:'c',c1:'-'}
+,{n:'2',z:'(this.mon_trans[1].psel == 1)_1',h1:'1',t:'c',c1:'((this.mon_trans[1].penable == 1) && ((this.mon_trans[1].pwrite == this.drv_trans.write_read) && ((this.mon_trans[1].paddr == this.drv_trans.addr_in) && ((this.mon_trans[1].pwdata == this.drv_trans.wdata_in) && (this.mon_trans[1].pstrb == this.drv_trans.strb_in)))))'}
+,{n:'3',z:'(this.mon_trans[1].penable == 1)_0',h1:'0',t:'c',c1:'(this.mon_trans[1].psel == 1)'}
+,{n:'4',z:'(this.mon_trans[1].penable == 1)_1',h1:'1',t:'c',c1:'((this.mon_trans[1].psel == 1) && ((this.mon_trans[1].pwrite == this.drv_trans.write_read) && ((this.mon_trans[1].paddr == this.drv_trans.addr_in) && ((this.mon_trans[1].pwdata == this.drv_trans.wdata_in) && (this.mon_trans[1].pstrb == this.drv_trans.strb_in)))))'}
+,{n:'5',z:'(this.mon_trans[1].pwrite == this.drv_trans.write_read)_0',h1:'1',t:'c',c1:'((this.mon_trans[1].psel == 1) && (this.mon_trans[1].penable == 1))'}
+,{n:'6',z:'(this.mon_trans[1].pwrite == this.drv_trans.write_read)_1',h1:'1',t:'c',c1:'((this.mon_trans[1].psel == 1) && (this.mon_trans[1].penable == 1) && ((this.mon_trans[1].paddr == this.drv_trans.addr_in) && ((this.mon_trans[1].pwdata == this.drv_trans.wdata_in) && (this.mon_trans[1].pstrb == this.drv_trans.strb_in))))'}
+,{n:'7',z:'(this.mon_trans[1].paddr == this.drv_trans.addr_in)_0',h1:'1',t:'c',c1:'((this.mon_trans[1].psel == 1) && (this.mon_trans[1].penable == 1) && (this.mon_trans[1].pwrite == this.drv_trans.write_read))'}
+,{n:'8',z:'(this.mon_trans[1].paddr == this.drv_trans.addr_in)_1',h1:'1',t:'c',c1:'((this.mon_trans[1].psel == 1) && (this.mon_trans[1].penable == 1) && (this.mon_trans[1].pwrite == this.drv_trans.write_read) && ((this.mon_trans[1].pwdata == this.drv_trans.wdata_in) && (this.mon_trans[1].pstrb == this.drv_trans.strb_in)))'}
+,{n:'9',z:'(this.mon_trans[1].pwdata == this.drv_trans.wdata_in)_0',h1:'1',t:'c',c1:'((this.mon_trans[1].psel == 1) && (this.mon_trans[1].penable == 1) && (this.mon_trans[1].pwrite == this.drv_trans.write_read) && (this.mon_trans[1].paddr == this.drv_trans.addr_in))'}
+,{n:'10',z:'(this.mon_trans[1].pwdata == this.drv_trans.wdata_in)_1',h1:'1',t:'c',c1:'((this.mon_trans[1].psel == 1) && (this.mon_trans[1].penable == 1) && (this.mon_trans[1].pwrite == this.drv_trans.write_read) && (this.mon_trans[1].paddr == this.drv_trans.addr_in) && (this.mon_trans[1].pstrb == this.drv_trans.strb_in))'}
+,{n:'11',z:'(this.mon_trans[1].pstrb == this.drv_trans.strb_in)_0',h1:'0',t:'c',c1:'((this.mon_trans[1].psel == 1) && (this.mon_trans[1].penable == 1) && (this.mon_trans[1].pwrite == this.drv_trans.write_read) && (this.mon_trans[1].paddr == this.drv_trans.addr_in) && (this.mon_trans[1].pwdata == this.drv_trans.wdata_in))'}
+,{n:'12',z:'(this.mon_trans[1].pstrb == this.drv_trans.strb_in)_1',h1:'1',t:'c',c1:'((this.mon_trans[1].psel == 1) && (this.mon_trans[1].penable == 1) && (this.mon_trans[1].pwrite == this.drv_trans.write_read) && (this.mon_trans[1].paddr == this.drv_trans.addr_in) && (this.mon_trans[1].pwdata == this.drv_trans.wdata_in))'}
+]}
+,{anchor:'cvg478',items:[{s:'3',x:'FC',z:'((this.mon_trans[2].psel == 0) && (this.mon_trans[2].penable == 0) && (this.mon_trans[2].transfer_done == 1) && (this.mon_trans[2].paddr == this.drv_trans.addr_in) && (this.mon_trans[2].pwdata == this.drv_trans.wdata_in) && (this.mon_trans[2].pstrb == this.drv_trans.strb_in))',c:'R',p:'33.33',d:'0',F:'1'}
+,{}
+,{z:'(this.mon_trans[2].psel == 0)',c:'r',r:'\'_0\' not hit',i:'Hit \'_0\''}
+,{z:'(this.mon_trans[2].penable == 0)',c:'r',r:'\'_0\' not hit',i:'Hit \'_0\''}
+,{z:'(this.mon_trans[2].transfer_done == 1)',c:'r',r:'\'_0\' not hit',i:'Hit \'_0\''}
+,{z:'(this.mon_trans[2].paddr == this.drv_trans.addr_in)',c:'g',r:'',i:''}
+,{z:'(this.mon_trans[2].pwdata == this.drv_trans.wdata_in)',c:'g',r:'',i:''}
+,{z:'(this.mon_trans[2].pstrb == this.drv_trans.strb_in)',c:'r',r:'\'_0\' not hit',i:'Hit \'_0\''}
+,{}
+,{n:'1',z:'(this.mon_trans[2].psel == 0)_0',h1:'0',t:'c',c1:'-'}
+,{n:'2',z:'(this.mon_trans[2].psel == 0)_1',h1:'1',t:'c',c1:'((this.mon_trans[2].penable == 0) && ((this.mon_trans[2].transfer_done == 1) && ((this.mon_trans[2].paddr == this.drv_trans.addr_in) && ((this.mon_trans[2].pwdata == this.drv_trans.wdata_in) && (this.mon_trans[2].pstrb == this.drv_trans.strb_in)))))'}
+,{n:'3',z:'(this.mon_trans[2].penable == 0)_0',h1:'0',t:'c',c1:'(this.mon_trans[2].psel == 0)'}
+,{n:'4',z:'(this.mon_trans[2].penable == 0)_1',h1:'1',t:'c',c1:'((this.mon_trans[2].psel == 0) && ((this.mon_trans[2].transfer_done == 1) && ((this.mon_trans[2].paddr == this.drv_trans.addr_in) && ((this.mon_trans[2].pwdata == this.drv_trans.wdata_in) && (this.mon_trans[2].pstrb == this.drv_trans.strb_in)))))'}
+,{n:'5',z:'(this.mon_trans[2].transfer_done == 1)_0',h1:'0',t:'c',c1:'((this.mon_trans[2].psel == 0) && (this.mon_trans[2].penable == 0))'}
+,{n:'6',z:'(this.mon_trans[2].transfer_done == 1)_1',h1:'1',t:'c',c1:'((this.mon_trans[2].psel == 0) && (this.mon_trans[2].penable == 0) && ((this.mon_trans[2].paddr == this.drv_trans.addr_in) && ((this.mon_trans[2].pwdata == this.drv_trans.wdata_in) && (this.mon_trans[2].pstrb == this.drv_trans.strb_in))))'}
+,{n:'7',z:'(this.mon_trans[2].paddr == this.drv_trans.addr_in)_0',h1:'1',t:'c',c1:'((this.mon_trans[2].psel == 0) && (this.mon_trans[2].penable == 0) && (this.mon_trans[2].transfer_done == 1))'}
+,{n:'8',z:'(this.mon_trans[2].paddr == this.drv_trans.addr_in)_1',h1:'1',t:'c',c1:'((this.mon_trans[2].psel == 0) && (this.mon_trans[2].penable == 0) && (this.mon_trans[2].transfer_done == 1) && ((this.mon_trans[2].pwdata == this.drv_trans.wdata_in) && (this.mon_trans[2].pstrb == this.drv_trans.strb_in)))'}
+,{n:'9',z:'(this.mon_trans[2].pwdata == this.drv_trans.wdata_in)_0',h1:'1',t:'c',c1:'((this.mon_trans[2].psel == 0) && (this.mon_trans[2].penable == 0) && (this.mon_trans[2].transfer_done == 1) && (this.mon_trans[2].paddr == this.drv_trans.addr_in))'}
+,{n:'10',z:'(this.mon_trans[2].pwdata == this.drv_trans.wdata_in)_1',h1:'1',t:'c',c1:'((this.mon_trans[2].psel == 0) && (this.mon_trans[2].penable == 0) && (this.mon_trans[2].transfer_done == 1) && (this.mon_trans[2].paddr == this.drv_trans.addr_in) && (this.mon_trans[2].pstrb == this.drv_trans.strb_in))'}
+,{n:'11',z:'(this.mon_trans[2].pstrb == this.drv_trans.strb_in)_0',h1:'0',t:'c',c1:'((this.mon_trans[2].psel == 0) && (this.mon_trans[2].penable == 0) && (this.mon_trans[2].transfer_done == 1) && (this.mon_trans[2].paddr == this.drv_trans.addr_in) && (this.mon_trans[2].pwdata == this.drv_trans.wdata_in))'}
+,{n:'12',z:'(this.mon_trans[2].pstrb == this.drv_trans.strb_in)_1',h1:'1',t:'c',c1:'((this.mon_trans[2].psel == 0) && (this.mon_trans[2].penable == 0) && (this.mon_trans[2].transfer_done == 1) && (this.mon_trans[2].paddr == this.drv_trans.addr_in) && (this.mon_trans[2].pwdata == this.drv_trans.wdata_in))'}
 ]}
 ],
-c700:[{dummy:0}
-,{anchor:'cvg705',cr:'m',items:[{s:'3',x:'FC',z:'((this.mon_in2scb_trans.addr_in == this.mon2scb_trans.paddr) && (this.mon_in2scb_trans.wdata_in == this.mon2scb_trans.pwdata) && (this.mon_in2scb_trans.strb_in == this.mon2scb_trans.pstrb) && (this.mon_in2scb_trans.pslverr == this.mon2scb_trans.error) && (this.mon_in2scb_trans.pready == this.mon2scb_trans.transfer_done))',c:'R',p:'0.00',d:'0',F:'1'}
+c696:[{dummy:0}
+,{anchor:'cvg701',cr:'m',items:[{s:'3',x:'FC',z:'((this.mon_trans[0].psel == 1) && (this.mon_trans[0].penable == 0))',c:'R',p:'0.00',d:'0',F:'1'}
 ,{}
-,{z:'(this.mon_in2scb_trans.addr_in == this.mon2scb_trans.paddr)',c:'r',r:'\'_1\' not hit',i:'Hit \'_1\''}
-,{z:'(this.mon_in2scb_trans.wdata_in == this.mon2scb_trans.pwdata)',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
-,{z:'(this.mon_in2scb_trans.strb_in == this.mon2scb_trans.pstrb)',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
-,{z:'(this.mon_in2scb_trans.pslverr == this.mon2scb_trans.error)',c:'r',r:'No hits',i:'Hit \'_0\' and \'_1\''}
-,{z:'(this.mon_in2scb_trans.pready == this.mon2scb_trans.transfer_done)',c:'r',r:'\'_1\' not hit',i:'Hit \'_1\''}
+,{z:'(this.mon_trans[0].psel == 1)',c:'r',r:'\'_0\' not hit',i:'Hit \'_0\''}
+,{z:'(this.mon_trans[0].penable == 0)',c:'r',r:'\'_0\' not hit',i:'Hit \'_0\''}
 ,{}
-,{n:'1',z:'(this.mon_in2scb_trans.addr_in == this.mon2scb_trans.paddr)_0',h1:'1',t:'c',c1:'-'}
-,{n:'2',z:'(this.mon_in2scb_trans.addr_in == this.mon2scb_trans.paddr)_1',h1:'0',t:'c',c1:'((this.mon_in2scb_trans.wdata_in == this.mon2scb_trans.pwdata) && ((this.mon_in2scb_trans.strb_in == this.mon2scb_trans.pstrb) && ((this.mon_in2scb_trans.pslverr == this.mon2scb_trans.error) && (this.mon_in2scb_trans.pready == this.mon2scb_trans.transfer_done))))'}
-,{n:'3',z:'(this.mon_in2scb_trans.wdata_in == this.mon2scb_trans.pwdata)_0',h1:'0',t:'c',c1:'(this.mon_in2scb_trans.addr_in == this.mon2scb_trans.paddr)'}
-,{n:'4',z:'(this.mon_in2scb_trans.wdata_in == this.mon2scb_trans.pwdata)_1',h1:'0',t:'c',c1:'((this.mon_in2scb_trans.addr_in == this.mon2scb_trans.paddr) && ((this.mon_in2scb_trans.strb_in == this.mon2scb_trans.pstrb) && ((this.mon_in2scb_trans.pslverr == this.mon2scb_trans.error) && (this.mon_in2scb_trans.pready == this.mon2scb_trans.transfer_done))))'}
-,{n:'5',z:'(this.mon_in2scb_trans.strb_in == this.mon2scb_trans.pstrb)_0',h1:'0',t:'c',c1:'((this.mon_in2scb_trans.addr_in == this.mon2scb_trans.paddr) && (this.mon_in2scb_trans.wdata_in == this.mon2scb_trans.pwdata))'}
-,{n:'6',z:'(this.mon_in2scb_trans.strb_in == this.mon2scb_trans.pstrb)_1',h1:'0',t:'c',c1:'((this.mon_in2scb_trans.addr_in == this.mon2scb_trans.paddr) && (this.mon_in2scb_trans.wdata_in == this.mon2scb_trans.pwdata) && ((this.mon_in2scb_trans.pslverr == this.mon2scb_trans.error) && (this.mon_in2scb_trans.pready == this.mon2scb_trans.transfer_done)))'}
-,{n:'7',z:'(this.mon_in2scb_trans.pslverr == this.mon2scb_trans.error)_0',h1:'0',t:'c',c1:'((this.mon_in2scb_trans.addr_in == this.mon2scb_trans.paddr) && (this.mon_in2scb_trans.wdata_in == this.mon2scb_trans.pwdata) && (this.mon_in2scb_trans.strb_in == this.mon2scb_trans.pstrb))'}
-,{n:'8',z:'(this.mon_in2scb_trans.pslverr == this.mon2scb_trans.error)_1',h1:'0',t:'c',c1:'((this.mon_in2scb_trans.addr_in == this.mon2scb_trans.paddr) && (this.mon_in2scb_trans.wdata_in == this.mon2scb_trans.pwdata) && (this.mon_in2scb_trans.strb_in == this.mon2scb_trans.pstrb) && (this.mon_in2scb_trans.pready == this.mon2scb_trans.transfer_done))'}
-,{n:'9',z:'(this.mon_in2scb_trans.pready == this.mon2scb_trans.transfer_done)_0',h1:'1',t:'c',c1:'((this.mon_in2scb_trans.addr_in == this.mon2scb_trans.paddr) && (this.mon_in2scb_trans.wdata_in == this.mon2scb_trans.pwdata) && (this.mon_in2scb_trans.strb_in == this.mon2scb_trans.pstrb) && (this.mon_in2scb_trans.pslverr == this.mon2scb_trans.error))'}
-,{n:'10',z:'(this.mon_in2scb_trans.pready == this.mon2scb_trans.transfer_done)_1',h1:'0',t:'c',c1:'((this.mon_in2scb_trans.addr_in == this.mon2scb_trans.paddr) && (this.mon_in2scb_trans.wdata_in == this.mon2scb_trans.pwdata) && (this.mon_in2scb_trans.strb_in == this.mon2scb_trans.pstrb) && (this.mon_in2scb_trans.pslverr == this.mon2scb_trans.error))'}
+,{n:'1',z:'(this.mon_trans[0].psel == 1)_0',h1:'0',t:'c',c1:'-'}
+,{n:'2',z:'(this.mon_trans[0].psel == 1)_1',h1:'1',t:'c',c1:'(this.mon_trans[0].penable == 0)'}
+,{n:'3',z:'(this.mon_trans[0].penable == 0)_0',h1:'0',t:'c',c1:'(this.mon_trans[0].psel == 1)'}
+,{n:'4',z:'(this.mon_trans[0].penable == 0)_1',h1:'1',t:'c',c1:'(this.mon_trans[0].psel == 1)'}
 ]}
-,{anchor:'cvg707',items:[{s:'3',x:'FC',z:'((this.mon_in2scb_trans.addr_in == this.mon2scb_trans.paddr) && (this.mon_in2scb_trans.prdata == this.mon2scb_trans.rdata_out) && (this.mon_in2scb_trans.pslverr == this.mon2scb_trans.error) && (this.mon_in2scb_trans.pready == this.mon2scb_trans.transfer_done))',c:'Y',p:'50.00',d:'0',F:'1'}
+,{anchor:'cvg703',items:[{s:'3',x:'FC',z:'((this.mon_trans[1].psel == 1) && (this.mon_trans[1].penable == 1) && (this.mon_trans[1].pwrite == this.drv_trans.write_read) && (this.mon_trans[1].paddr == this.drv_trans.addr_in) && (this.mon_trans[1].pwdata == this.drv_trans.wdata_in) && (this.mon_trans[1].pstrb == this.drv_trans.strb_in))',c:'Y',p:'50.00',d:'0',F:'1'}
 ,{}
-,{z:'(this.mon_in2scb_trans.addr_in == this.mon2scb_trans.paddr)',c:'g',r:'',i:''}
-,{z:'(this.mon_in2scb_trans.prdata == this.mon2scb_trans.rdata_out)',c:'g',r:'',i:''}
-,{z:'(this.mon_in2scb_trans.pslverr == this.mon2scb_trans.error)',c:'r',r:'\'_0\' not hit',i:'Hit \'_0\''}
-,{z:'(this.mon_in2scb_trans.pready == this.mon2scb_trans.transfer_done)',c:'r',r:'\'_0\' not hit',i:'Hit \'_0\''}
+,{z:'(this.mon_trans[1].psel == 1)',c:'r',r:'\'_0\' not hit',i:'Hit \'_0\''}
+,{z:'(this.mon_trans[1].penable == 1)',c:'r',r:'\'_0\' not hit',i:'Hit \'_0\''}
+,{z:'(this.mon_trans[1].pwrite == this.drv_trans.write_read)',c:'g',r:'',i:''}
+,{z:'(this.mon_trans[1].paddr == this.drv_trans.addr_in)',c:'g',r:'',i:''}
+,{z:'(this.mon_trans[1].pwdata == this.drv_trans.wdata_in)',c:'g',r:'',i:''}
+,{z:'(this.mon_trans[1].pstrb == this.drv_trans.strb_in)',c:'r',r:'\'_0\' not hit',i:'Hit \'_0\''}
 ,{}
-,{n:'1',z:'(this.mon_in2scb_trans.addr_in == this.mon2scb_trans.paddr)_0',h1:'1',t:'c',c1:'-'}
-,{n:'2',z:'(this.mon_in2scb_trans.addr_in == this.mon2scb_trans.paddr)_1',h1:'1',t:'c',c1:'((this.mon_in2scb_trans.prdata == this.mon2scb_trans.rdata_out) && ((this.mon_in2scb_trans.pslverr == this.mon2scb_trans.error) && (this.mon_in2scb_trans.pready == this.mon2scb_trans.transfer_done)))'}
-,{n:'3',z:'(this.mon_in2scb_trans.prdata == this.mon2scb_trans.rdata_out)_0',h1:'1',t:'c',c1:'(this.mon_in2scb_trans.addr_in == this.mon2scb_trans.paddr)'}
-,{n:'4',z:'(this.mon_in2scb_trans.prdata == this.mon2scb_trans.rdata_out)_1',h1:'1',t:'c',c1:'((this.mon_in2scb_trans.addr_in == this.mon2scb_trans.paddr) && ((this.mon_in2scb_trans.pslverr == this.mon2scb_trans.error) && (this.mon_in2scb_trans.pready == this.mon2scb_trans.transfer_done)))'}
-,{n:'5',z:'(this.mon_in2scb_trans.pslverr == this.mon2scb_trans.error)_0',h1:'0',t:'c',c1:'((this.mon_in2scb_trans.addr_in == this.mon2scb_trans.paddr) && (this.mon_in2scb_trans.prdata == this.mon2scb_trans.rdata_out))'}
-,{n:'6',z:'(this.mon_in2scb_trans.pslverr == this.mon2scb_trans.error)_1',h1:'1',t:'c',c1:'((this.mon_in2scb_trans.addr_in == this.mon2scb_trans.paddr) && (this.mon_in2scb_trans.prdata == this.mon2scb_trans.rdata_out) && (this.mon_in2scb_trans.pready == this.mon2scb_trans.transfer_done))'}
-,{n:'7',z:'(this.mon_in2scb_trans.pready == this.mon2scb_trans.transfer_done)_0',h1:'0',t:'c',c1:'((this.mon_in2scb_trans.addr_in == this.mon2scb_trans.paddr) && (this.mon_in2scb_trans.prdata == this.mon2scb_trans.rdata_out) && (this.mon_in2scb_trans.pslverr == this.mon2scb_trans.error))'}
-,{n:'8',z:'(this.mon_in2scb_trans.pready == this.mon2scb_trans.transfer_done)_1',h1:'1',t:'c',c1:'((this.mon_in2scb_trans.addr_in == this.mon2scb_trans.paddr) && (this.mon_in2scb_trans.prdata == this.mon2scb_trans.rdata_out) && (this.mon_in2scb_trans.pslverr == this.mon2scb_trans.error))'}
+,{n:'1',z:'(this.mon_trans[1].psel == 1)_0',h1:'0',t:'c',c1:'-'}
+,{n:'2',z:'(this.mon_trans[1].psel == 1)_1',h1:'1',t:'c',c1:'((this.mon_trans[1].penable == 1) && ((this.mon_trans[1].pwrite == this.drv_trans.write_read) && ((this.mon_trans[1].paddr == this.drv_trans.addr_in) && ((this.mon_trans[1].pwdata == this.drv_trans.wdata_in) && (this.mon_trans[1].pstrb == this.drv_trans.strb_in)))))'}
+,{n:'3',z:'(this.mon_trans[1].penable == 1)_0',h1:'0',t:'c',c1:'(this.mon_trans[1].psel == 1)'}
+,{n:'4',z:'(this.mon_trans[1].penable == 1)_1',h1:'1',t:'c',c1:'((this.mon_trans[1].psel == 1) && ((this.mon_trans[1].pwrite == this.drv_trans.write_read) && ((this.mon_trans[1].paddr == this.drv_trans.addr_in) && ((this.mon_trans[1].pwdata == this.drv_trans.wdata_in) && (this.mon_trans[1].pstrb == this.drv_trans.strb_in)))))'}
+,{n:'5',z:'(this.mon_trans[1].pwrite == this.drv_trans.write_read)_0',h1:'1',t:'c',c1:'((this.mon_trans[1].psel == 1) && (this.mon_trans[1].penable == 1))'}
+,{n:'6',z:'(this.mon_trans[1].pwrite == this.drv_trans.write_read)_1',h1:'1',t:'c',c1:'((this.mon_trans[1].psel == 1) && (this.mon_trans[1].penable == 1) && ((this.mon_trans[1].paddr == this.drv_trans.addr_in) && ((this.mon_trans[1].pwdata == this.drv_trans.wdata_in) && (this.mon_trans[1].pstrb == this.drv_trans.strb_in))))'}
+,{n:'7',z:'(this.mon_trans[1].paddr == this.drv_trans.addr_in)_0',h1:'1',t:'c',c1:'((this.mon_trans[1].psel == 1) && (this.mon_trans[1].penable == 1) && (this.mon_trans[1].pwrite == this.drv_trans.write_read))'}
+,{n:'8',z:'(this.mon_trans[1].paddr == this.drv_trans.addr_in)_1',h1:'1',t:'c',c1:'((this.mon_trans[1].psel == 1) && (this.mon_trans[1].penable == 1) && (this.mon_trans[1].pwrite == this.drv_trans.write_read) && ((this.mon_trans[1].pwdata == this.drv_trans.wdata_in) && (this.mon_trans[1].pstrb == this.drv_trans.strb_in)))'}
+,{n:'9',z:'(this.mon_trans[1].pwdata == this.drv_trans.wdata_in)_0',h1:'1',t:'c',c1:'((this.mon_trans[1].psel == 1) && (this.mon_trans[1].penable == 1) && (this.mon_trans[1].pwrite == this.drv_trans.write_read) && (this.mon_trans[1].paddr == this.drv_trans.addr_in))'}
+,{n:'10',z:'(this.mon_trans[1].pwdata == this.drv_trans.wdata_in)_1',h1:'1',t:'c',c1:'((this.mon_trans[1].psel == 1) && (this.mon_trans[1].penable == 1) && (this.mon_trans[1].pwrite == this.drv_trans.write_read) && (this.mon_trans[1].paddr == this.drv_trans.addr_in) && (this.mon_trans[1].pstrb == this.drv_trans.strb_in))'}
+,{n:'11',z:'(this.mon_trans[1].pstrb == this.drv_trans.strb_in)_0',h1:'0',t:'c',c1:'((this.mon_trans[1].psel == 1) && (this.mon_trans[1].penable == 1) && (this.mon_trans[1].pwrite == this.drv_trans.write_read) && (this.mon_trans[1].paddr == this.drv_trans.addr_in) && (this.mon_trans[1].pwdata == this.drv_trans.wdata_in))'}
+,{n:'12',z:'(this.mon_trans[1].pstrb == this.drv_trans.strb_in)_1',h1:'1',t:'c',c1:'((this.mon_trans[1].psel == 1) && (this.mon_trans[1].penable == 1) && (this.mon_trans[1].pwrite == this.drv_trans.write_read) && (this.mon_trans[1].paddr == this.drv_trans.addr_in) && (this.mon_trans[1].pwdata == this.drv_trans.wdata_in))'}
+]}
+,{anchor:'cvg705',items:[{s:'3',x:'FC',z:'((this.mon_trans[2].psel == 0) && (this.mon_trans[2].penable == 0) && (this.mon_trans[2].transfer_done == 1) && (this.mon_trans[2].paddr == this.drv_trans.addr_in) && (this.mon_trans[2].pwdata == this.drv_trans.wdata_in) && (this.mon_trans[2].pstrb == this.drv_trans.strb_in))',c:'R',p:'33.33',d:'0',F:'1'}
+,{}
+,{z:'(this.mon_trans[2].psel == 0)',c:'r',r:'\'_0\' not hit',i:'Hit \'_0\''}
+,{z:'(this.mon_trans[2].penable == 0)',c:'r',r:'\'_0\' not hit',i:'Hit \'_0\''}
+,{z:'(this.mon_trans[2].transfer_done == 1)',c:'r',r:'\'_0\' not hit',i:'Hit \'_0\''}
+,{z:'(this.mon_trans[2].paddr == this.drv_trans.addr_in)',c:'g',r:'',i:''}
+,{z:'(this.mon_trans[2].pwdata == this.drv_trans.wdata_in)',c:'g',r:'',i:''}
+,{z:'(this.mon_trans[2].pstrb == this.drv_trans.strb_in)',c:'r',r:'\'_0\' not hit',i:'Hit \'_0\''}
+,{}
+,{n:'1',z:'(this.mon_trans[2].psel == 0)_0',h1:'0',t:'c',c1:'-'}
+,{n:'2',z:'(this.mon_trans[2].psel == 0)_1',h1:'1',t:'c',c1:'((this.mon_trans[2].penable == 0) && ((this.mon_trans[2].transfer_done == 1) && ((this.mon_trans[2].paddr == this.drv_trans.addr_in) && ((this.mon_trans[2].pwdata == this.drv_trans.wdata_in) && (this.mon_trans[2].pstrb == this.drv_trans.strb_in)))))'}
+,{n:'3',z:'(this.mon_trans[2].penable == 0)_0',h1:'0',t:'c',c1:'(this.mon_trans[2].psel == 0)'}
+,{n:'4',z:'(this.mon_trans[2].penable == 0)_1',h1:'1',t:'c',c1:'((this.mon_trans[2].psel == 0) && ((this.mon_trans[2].transfer_done == 1) && ((this.mon_trans[2].paddr == this.drv_trans.addr_in) && ((this.mon_trans[2].pwdata == this.drv_trans.wdata_in) && (this.mon_trans[2].pstrb == this.drv_trans.strb_in)))))'}
+,{n:'5',z:'(this.mon_trans[2].transfer_done == 1)_0',h1:'0',t:'c',c1:'((this.mon_trans[2].psel == 0) && (this.mon_trans[2].penable == 0))'}
+,{n:'6',z:'(this.mon_trans[2].transfer_done == 1)_1',h1:'1',t:'c',c1:'((this.mon_trans[2].psel == 0) && (this.mon_trans[2].penable == 0) && ((this.mon_trans[2].paddr == this.drv_trans.addr_in) && ((this.mon_trans[2].pwdata == this.drv_trans.wdata_in) && (this.mon_trans[2].pstrb == this.drv_trans.strb_in))))'}
+,{n:'7',z:'(this.mon_trans[2].paddr == this.drv_trans.addr_in)_0',h1:'1',t:'c',c1:'((this.mon_trans[2].psel == 0) && (this.mon_trans[2].penable == 0) && (this.mon_trans[2].transfer_done == 1))'}
+,{n:'8',z:'(this.mon_trans[2].paddr == this.drv_trans.addr_in)_1',h1:'1',t:'c',c1:'((this.mon_trans[2].psel == 0) && (this.mon_trans[2].penable == 0) && (this.mon_trans[2].transfer_done == 1) && ((this.mon_trans[2].pwdata == this.drv_trans.wdata_in) && (this.mon_trans[2].pstrb == this.drv_trans.strb_in)))'}
+,{n:'9',z:'(this.mon_trans[2].pwdata == this.drv_trans.wdata_in)_0',h1:'1',t:'c',c1:'((this.mon_trans[2].psel == 0) && (this.mon_trans[2].penable == 0) && (this.mon_trans[2].transfer_done == 1) && (this.mon_trans[2].paddr == this.drv_trans.addr_in))'}
+,{n:'10',z:'(this.mon_trans[2].pwdata == this.drv_trans.wdata_in)_1',h1:'1',t:'c',c1:'((this.mon_trans[2].psel == 0) && (this.mon_trans[2].penable == 0) && (this.mon_trans[2].transfer_done == 1) && (this.mon_trans[2].paddr == this.drv_trans.addr_in) && (this.mon_trans[2].pstrb == this.drv_trans.strb_in))'}
+,{n:'11',z:'(this.mon_trans[2].pstrb == this.drv_trans.strb_in)_0',h1:'0',t:'c',c1:'((this.mon_trans[2].psel == 0) && (this.mon_trans[2].penable == 0) && (this.mon_trans[2].transfer_done == 1) && (this.mon_trans[2].paddr == this.drv_trans.addr_in) && (this.mon_trans[2].pwdata == this.drv_trans.wdata_in))'}
+,{n:'12',z:'(this.mon_trans[2].pstrb == this.drv_trans.strb_in)_1',h1:'1',t:'c',c1:'((this.mon_trans[2].psel == 0) && (this.mon_trans[2].penable == 0) && (this.mon_trans[2].transfer_done == 1) && (this.mon_trans[2].paddr == this.drv_trans.addr_in) && (this.mon_trans[2].pwdata == this.drv_trans.wdata_in))'}
 ]}
 ],
 dummyEnd:0

@@ -2,154 +2,154 @@ var g_data = {
 b5:[{dummy:0},
 {anchor:'cvg182',items:[{z:'        if (!PRESETn)',f:'apb_master.sv',l:'54',c:'G',p:'100.00'}
 ,{cr:'c',t:'I',z:'        if (!PRESETn)',f:'apb_master.sv',l:'54',h:'4',c:'g'}
-,{cr:'c',t:'E',z:'        else',f:'apb_master.sv',l:'59',h:'12',c:'g'}
+,{cr:'c',t:'E',z:'        else',f:'apb_master.sv',l:'59',h:'46',c:'g'}
 ]},
 {anchor:'cvg183',items:[{z:'        case (state)',f:'apb_master.sv',l:'70',c:'Y',p:'75.00'}
-,{cr:'c',t:'T',z:'            IDLE: begin',f:'apb_master.sv',l:'71',h:'6',c:'g'}
-,{cr:'c',t:'T',z:'            SETUP: begin',f:'apb_master.sv',l:'75',h:'2',c:'g'}
-,{cr:'c',t:'T',z:'            ACCESS: begin',f:'apb_master.sv',l:'79',h:'6',c:'g'}
+,{cr:'c',t:'T',z:'            IDLE: begin',f:'apb_master.sv',l:'71',h:'15',c:'g'}
+,{cr:'c',t:'T',z:'            SETUP: begin',f:'apb_master.sv',l:'75',h:'13',c:'g'}
+,{cr:'c',t:'T',z:'            ACCESS: begin',f:'apb_master.sv',l:'79',h:'25',c:'g'}
 ,{cr:'m',t:'T',z:'            default: next_state = IDLE;',f:'apb_master.sv',l:'84',h:'0',c:'r'}
 ]},
 {anchor:'cvg184',items:[{z:'                if (transfer)',f:'apb_master.sv',l:'72',c:'G',p:'100.00'}
-,{cr:'c',t:'I',z:'                if (transfer)',f:'apb_master.sv',l:'72',h:'2',c:'g'}
-,{cr:'c',t:'A',z:'                if (transfer)',f:'apb_master.sv',l:'72',h:'4',c:'g'}
+,{cr:'c',t:'I',z:'                if (transfer)',f:'apb_master.sv',l:'72',h:'14',c:'g'}
+,{cr:'c',t:'A',z:'                if (transfer)',f:'apb_master.sv',l:'72',h:'1',c:'g'}
 ]},
 {anchor:'cvg185',items:[{z:'                if (PREADY)',f:'apb_master.sv',l:'81',c:'G',p:'100.00'}
-,{cr:'c',t:'I',z:'                if (PREADY)',f:'apb_master.sv',l:'81',h:'4',c:'g'}
-,{cr:'c',t:'A',z:'                if (PREADY)',f:'apb_master.sv',l:'81',h:'2',c:'g'}
+,{cr:'c',t:'I',z:'                if (PREADY)',f:'apb_master.sv',l:'81',h:'18',c:'g'}
+,{cr:'c',t:'A',z:'                if (PREADY)',f:'apb_master.sv',l:'81',h:'7',c:'g'}
 ]},
 {anchor:'cvg186',items:[{z:'        if (!PRESETn) begin',f:'apb_master.sv',l:'91',c:'G',p:'100.00'}
 ,{cr:'c',t:'I',z:'        if (!PRESETn) begin',f:'apb_master.sv',l:'91',h:'4',c:'g'}
-,{cr:'c',t:'T',z:'        else if (state == IDLE && transfer) begin',f:'apb_master.sv',l:'97',h:'2',c:'g'}
-,{cr:'c',t:'A',z:'        if (!PRESETn) begin',f:'apb_master.sv',l:'91',h:'10',c:'g'}
+,{cr:'c',t:'T',z:'        else if (state == IDLE && transfer) begin',f:'apb_master.sv',l:'97',h:'13',c:'g'}
+,{cr:'c',t:'A',z:'        if (!PRESETn) begin',f:'apb_master.sv',l:'91',h:'39',c:'g'}
 ]},
 {anchor:'cvg187',items:[{z:'        if (!PRESETn) begin',f:'apb_master.sv',l:'109',c:'G',p:'100.00'}
 ,{cr:'c',t:'I',z:'        if (!PRESETn) begin',f:'apb_master.sv',l:'109',h:'4',c:'g'}
-,{cr:'c',t:'E',z:'        else begin',f:'apb_master.sv',l:'115',h:'8',c:'g'}
+,{cr:'c',t:'E',z:'        else begin',f:'apb_master.sv',l:'115',h:'40',c:'g'}
 ]},
 {anchor:'cvg188',items:[{z:'            case (state)',f:'apb_master.sv',l:'116',c:'G',p:'100.00'}
-,{cr:'c',t:'T',z:'                SETUP: begin',f:'apb_master.sv',l:'117',h:'2',c:'g'}
-,{cr:'c',t:'T',z:'                default: begin',f:'apb_master.sv',l:'130',h:'6',c:'g'}
+,{cr:'c',t:'T',z:'                SETUP: begin',f:'apb_master.sv',l:'117',h:'13',c:'g'}
+,{cr:'c',t:'T',z:'                default: begin',f:'apb_master.sv',l:'130',h:'27',c:'g'}
 ]},
 {anchor:'cvg189',items:[{z:'                    if (write_read_reg) begin',f:'apb_master.sv',l:'121',c:'G',p:'100.00'}
-,{cr:'c',t:'I',z:'                    if (write_read_reg) begin',f:'apb_master.sv',l:'121',h:'1',c:'g'}
-,{cr:'c',t:'E',z:'                    else begin',f:'apb_master.sv',l:'125',h:'1',c:'g'}
+,{cr:'c',t:'I',z:'                    if (write_read_reg) begin',f:'apb_master.sv',l:'121',h:'7',c:'g'}
+,{cr:'c',t:'E',z:'                    else begin',f:'apb_master.sv',l:'125',h:'6',c:'g'}
 ]},
 {anchor:'cvg190',items:[{z:'        if (!PRESETn) begin',f:'apb_master.sv',l:'143',c:'G',p:'100.00'}
 ,{cr:'c',t:'I',z:'        if (!PRESETn) begin',f:'apb_master.sv',l:'143',h:'4',c:'g'}
-,{cr:'c',t:'T',z:'        else if (state == ACCESS && PREADY && !write_read_reg) begin',f:'apb_master.sv',l:'146',h:'1',c:'g'}
-,{cr:'c',t:'A',z:'        if (!PRESETn) begin',f:'apb_master.sv',l:'143',h:'11',c:'g'}
+,{cr:'c',t:'T',z:'        else if (state == ACCESS && PREADY && !write_read_reg) begin',f:'apb_master.sv',l:'146',h:'5',c:'g'}
+,{cr:'c',t:'A',z:'        if (!PRESETn) begin',f:'apb_master.sv',l:'143',h:'47',c:'g'}
 ]},
 {anchor:'cvg191',items:[{z:'        if (!PRESETn) begin',f:'apb_master.sv',l:'155',c:'G',p:'100.00'}
 ,{cr:'c',t:'I',z:'        if (!PRESETn) begin',f:'apb_master.sv',l:'155',h:'4',c:'g'}
-,{cr:'c',t:'E',z:'        else begin',f:'apb_master.sv',l:'158',h:'12',c:'g'}
+,{cr:'c',t:'E',z:'        else begin',f:'apb_master.sv',l:'158',h:'46',c:'g'}
 ]},
 {anchor:'cvg192',items:[{z:'            if (state == ACCESS && PREADY)',f:'apb_master.sv',l:'160',c:'G',p:'100.00'}
-,{cr:'c',t:'I',z:'            if (state == ACCESS && PREADY)',f:'apb_master.sv',l:'160',h:'2',c:'g'}
-,{cr:'c',t:'E',z:'            else',f:'apb_master.sv',l:'162',h:'10',c:'g'}
+,{cr:'c',t:'I',z:'            if (state == ACCESS && PREADY)',f:'apb_master.sv',l:'160',h:'12',c:'g'}
+,{cr:'c',t:'E',z:'            else',f:'apb_master.sv',l:'162',h:'34',c:'g'}
 ]},
 {anchor:'cvg193',items:[{z:'        if (!PRESETn) begin',f:'apb_master.sv',l:'170',c:'G',p:'100.00'}
 ,{cr:'c',t:'I',z:'        if (!PRESETn) begin',f:'apb_master.sv',l:'170',h:'4',c:'g'}
-,{cr:'c',t:'E',z:'        else begin',f:'apb_master.sv',l:'173',h:'11',c:'g'}
+,{cr:'c',t:'E',z:'        else begin',f:'apb_master.sv',l:'173',h:'48',c:'g'}
 ]},
 {anchor:'cvg194',items:[{z:'            if (state == ACCESS && PREADY && PSLVERR)',f:'apb_master.sv',l:'175',c:'G',p:'100.00'}
-,{cr:'c',t:'I',z:'            if (state == ACCESS && PREADY && PSLVERR)',f:'apb_master.sv',l:'175',h:'1',c:'g'}
-,{cr:'c',t:'T',z:'            else if (state == IDLE)',f:'apb_master.sv',l:'177',h:'5',c:'g'}
-,{cr:'c',t:'A',z:'            if (state == ACCESS && PREADY && PSLVERR)',f:'apb_master.sv',l:'175',h:'5',c:'g'}
+,{cr:'c',t:'I',z:'            if (state == ACCESS && PREADY && PSLVERR)',f:'apb_master.sv',l:'175',h:'5',c:'g'}
+,{cr:'c',t:'T',z:'            else if (state == IDLE)',f:'apb_master.sv',l:'177',h:'14',c:'g'}
+,{cr:'c',t:'A',z:'            if (state == ACCESS && PREADY && PSLVERR)',f:'apb_master.sv',l:'175',h:'29',c:'g'}
 ]}],
 b181:[{dummy:0},
 {anchor:'cvg182',items:[{z:'        if (!PRESETn)',f:'apb_master.sv',l:'54',c:'G',p:'100.00'}
 ,{cr:'c',t:'I',z:'        if (!PRESETn)',f:'apb_master.sv',l:'54',h:'4',c:'g'}
-,{cr:'c',t:'E',z:'        else',f:'apb_master.sv',l:'59',h:'12',c:'g'}
+,{cr:'c',t:'E',z:'        else',f:'apb_master.sv',l:'59',h:'46',c:'g'}
 ]},
 {anchor:'cvg183',items:[{z:'        case (state)',f:'apb_master.sv',l:'70',c:'Y',p:'75.00'}
-,{cr:'c',t:'T',z:'            IDLE: begin',f:'apb_master.sv',l:'71',h:'6',c:'g'}
-,{cr:'c',t:'T',z:'            SETUP: begin',f:'apb_master.sv',l:'75',h:'2',c:'g'}
-,{cr:'c',t:'T',z:'            ACCESS: begin',f:'apb_master.sv',l:'79',h:'6',c:'g'}
+,{cr:'c',t:'T',z:'            IDLE: begin',f:'apb_master.sv',l:'71',h:'15',c:'g'}
+,{cr:'c',t:'T',z:'            SETUP: begin',f:'apb_master.sv',l:'75',h:'13',c:'g'}
+,{cr:'c',t:'T',z:'            ACCESS: begin',f:'apb_master.sv',l:'79',h:'25',c:'g'}
 ,{cr:'m',t:'T',z:'            default: next_state = IDLE;',f:'apb_master.sv',l:'84',h:'0',c:'r'}
 ]},
 {anchor:'cvg184',items:[{z:'                if (transfer)',f:'apb_master.sv',l:'72',c:'G',p:'100.00'}
-,{cr:'c',t:'I',z:'                if (transfer)',f:'apb_master.sv',l:'72',h:'2',c:'g'}
-,{cr:'c',t:'A',z:'                if (transfer)',f:'apb_master.sv',l:'72',h:'4',c:'g'}
+,{cr:'c',t:'I',z:'                if (transfer)',f:'apb_master.sv',l:'72',h:'14',c:'g'}
+,{cr:'c',t:'A',z:'                if (transfer)',f:'apb_master.sv',l:'72',h:'1',c:'g'}
 ]},
 {anchor:'cvg185',items:[{z:'                if (PREADY)',f:'apb_master.sv',l:'81',c:'G',p:'100.00'}
-,{cr:'c',t:'I',z:'                if (PREADY)',f:'apb_master.sv',l:'81',h:'4',c:'g'}
-,{cr:'c',t:'A',z:'                if (PREADY)',f:'apb_master.sv',l:'81',h:'2',c:'g'}
+,{cr:'c',t:'I',z:'                if (PREADY)',f:'apb_master.sv',l:'81',h:'18',c:'g'}
+,{cr:'c',t:'A',z:'                if (PREADY)',f:'apb_master.sv',l:'81',h:'7',c:'g'}
 ]},
 {anchor:'cvg186',items:[{z:'        if (!PRESETn) begin',f:'apb_master.sv',l:'91',c:'G',p:'100.00'}
 ,{cr:'c',t:'I',z:'        if (!PRESETn) begin',f:'apb_master.sv',l:'91',h:'4',c:'g'}
-,{cr:'c',t:'T',z:'        else if (state == IDLE && transfer) begin',f:'apb_master.sv',l:'97',h:'2',c:'g'}
-,{cr:'c',t:'A',z:'        if (!PRESETn) begin',f:'apb_master.sv',l:'91',h:'10',c:'g'}
+,{cr:'c',t:'T',z:'        else if (state == IDLE && transfer) begin',f:'apb_master.sv',l:'97',h:'13',c:'g'}
+,{cr:'c',t:'A',z:'        if (!PRESETn) begin',f:'apb_master.sv',l:'91',h:'39',c:'g'}
 ]},
 {anchor:'cvg187',items:[{z:'        if (!PRESETn) begin',f:'apb_master.sv',l:'109',c:'G',p:'100.00'}
 ,{cr:'c',t:'I',z:'        if (!PRESETn) begin',f:'apb_master.sv',l:'109',h:'4',c:'g'}
-,{cr:'c',t:'E',z:'        else begin',f:'apb_master.sv',l:'115',h:'8',c:'g'}
+,{cr:'c',t:'E',z:'        else begin',f:'apb_master.sv',l:'115',h:'40',c:'g'}
 ]},
 {anchor:'cvg188',items:[{z:'            case (state)',f:'apb_master.sv',l:'116',c:'G',p:'100.00'}
-,{cr:'c',t:'T',z:'                SETUP: begin',f:'apb_master.sv',l:'117',h:'2',c:'g'}
-,{cr:'c',t:'T',z:'                default: begin',f:'apb_master.sv',l:'130',h:'6',c:'g'}
+,{cr:'c',t:'T',z:'                SETUP: begin',f:'apb_master.sv',l:'117',h:'13',c:'g'}
+,{cr:'c',t:'T',z:'                default: begin',f:'apb_master.sv',l:'130',h:'27',c:'g'}
 ]},
 {anchor:'cvg189',items:[{z:'                    if (write_read_reg) begin',f:'apb_master.sv',l:'121',c:'G',p:'100.00'}
-,{cr:'c',t:'I',z:'                    if (write_read_reg) begin',f:'apb_master.sv',l:'121',h:'1',c:'g'}
-,{cr:'c',t:'E',z:'                    else begin',f:'apb_master.sv',l:'125',h:'1',c:'g'}
+,{cr:'c',t:'I',z:'                    if (write_read_reg) begin',f:'apb_master.sv',l:'121',h:'7',c:'g'}
+,{cr:'c',t:'E',z:'                    else begin',f:'apb_master.sv',l:'125',h:'6',c:'g'}
 ]},
 {anchor:'cvg190',items:[{z:'        if (!PRESETn) begin',f:'apb_master.sv',l:'143',c:'G',p:'100.00'}
 ,{cr:'c',t:'I',z:'        if (!PRESETn) begin',f:'apb_master.sv',l:'143',h:'4',c:'g'}
-,{cr:'c',t:'T',z:'        else if (state == ACCESS && PREADY && !write_read_reg) begin',f:'apb_master.sv',l:'146',h:'1',c:'g'}
-,{cr:'c',t:'A',z:'        if (!PRESETn) begin',f:'apb_master.sv',l:'143',h:'11',c:'g'}
+,{cr:'c',t:'T',z:'        else if (state == ACCESS && PREADY && !write_read_reg) begin',f:'apb_master.sv',l:'146',h:'5',c:'g'}
+,{cr:'c',t:'A',z:'        if (!PRESETn) begin',f:'apb_master.sv',l:'143',h:'47',c:'g'}
 ]},
 {anchor:'cvg191',items:[{z:'        if (!PRESETn) begin',f:'apb_master.sv',l:'155',c:'G',p:'100.00'}
 ,{cr:'c',t:'I',z:'        if (!PRESETn) begin',f:'apb_master.sv',l:'155',h:'4',c:'g'}
-,{cr:'c',t:'E',z:'        else begin',f:'apb_master.sv',l:'158',h:'12',c:'g'}
+,{cr:'c',t:'E',z:'        else begin',f:'apb_master.sv',l:'158',h:'46',c:'g'}
 ]},
 {anchor:'cvg192',items:[{z:'            if (state == ACCESS && PREADY)',f:'apb_master.sv',l:'160',c:'G',p:'100.00'}
-,{cr:'c',t:'I',z:'            if (state == ACCESS && PREADY)',f:'apb_master.sv',l:'160',h:'2',c:'g'}
-,{cr:'c',t:'E',z:'            else',f:'apb_master.sv',l:'162',h:'10',c:'g'}
+,{cr:'c',t:'I',z:'            if (state == ACCESS && PREADY)',f:'apb_master.sv',l:'160',h:'12',c:'g'}
+,{cr:'c',t:'E',z:'            else',f:'apb_master.sv',l:'162',h:'34',c:'g'}
 ]},
 {anchor:'cvg193',items:[{z:'        if (!PRESETn) begin',f:'apb_master.sv',l:'170',c:'G',p:'100.00'}
 ,{cr:'c',t:'I',z:'        if (!PRESETn) begin',f:'apb_master.sv',l:'170',h:'4',c:'g'}
-,{cr:'c',t:'E',z:'        else begin',f:'apb_master.sv',l:'173',h:'11',c:'g'}
+,{cr:'c',t:'E',z:'        else begin',f:'apb_master.sv',l:'173',h:'48',c:'g'}
 ]},
 {anchor:'cvg194',items:[{z:'            if (state == ACCESS && PREADY && PSLVERR)',f:'apb_master.sv',l:'175',c:'G',p:'100.00'}
-,{cr:'c',t:'I',z:'            if (state == ACCESS && PREADY && PSLVERR)',f:'apb_master.sv',l:'175',h:'1',c:'g'}
-,{cr:'c',t:'T',z:'            else if (state == IDLE)',f:'apb_master.sv',l:'177',h:'5',c:'g'}
-,{cr:'c',t:'A',z:'            if (state == ACCESS && PREADY && PSLVERR)',f:'apb_master.sv',l:'175',h:'5',c:'g'}
+,{cr:'c',t:'I',z:'            if (state == ACCESS && PREADY && PSLVERR)',f:'apb_master.sv',l:'175',h:'5',c:'g'}
+,{cr:'c',t:'T',z:'            else if (state == IDLE)',f:'apb_master.sv',l:'177',h:'14',c:'g'}
+,{cr:'c',t:'A',z:'            if (state == ACCESS && PREADY && PSLVERR)',f:'apb_master.sv',l:'175',h:'29',c:'g'}
 ]}],
 b451:[{dummy:0},
-{anchor:'cvg452',items:[{z:' if(!vif.drv_cb.presetn)',f:'apb_driver.sv',l:'35',c:'G',p:'100.00'}
-,{cr:'c',t:'I',z:' if(!vif.drv_cb.presetn)',f:'apb_driver.sv',l:'35',h:'1',c:'g'}
-,{cr:'c',t:'E',z:' else',f:'apb_driver.sv',l:'52',h:'7',c:'g'}
+{anchor:'cvg452',items:[{z:' if(!vif.drv_cb.presetn)',f:'apb_driver.sv',l:'37',c:'Y',p:'50.00'}
+,{cr:'m',t:'I',z:' if(!vif.drv_cb.presetn)',f:'apb_driver.sv',l:'37',h:'0',c:'r'}
+,{cr:'c',t:'E',z:' else',f:'apb_driver.sv',l:'54',h:'25',c:'g'}
 ]}],
-b472:[{dummy:0},
-{anchor:'cvg473',items:[{z:'  if(mon_in2scb_trans.write_read==1)',f:'apb_scoreboard.sv',l:'23',c:'G',p:'100.00'}
-,{cr:'c',t:'I',z:'  if(mon_in2scb_trans.write_read==1)',f:'apb_scoreboard.sv',l:'23',h:'3',c:'g'}
-,{cr:'c',t:'E',z:'  else ',f:'apb_scoreboard.sv',l:'38',h:'5',c:'g'}
+b469:[{dummy:0},
+{anchor:'cvg470',items:[{z:'      if(mon_trans[0].psel==1 &&',f:'apb_scoreboard.sv',l:'141',c:'Y',p:'50.00'}
+,{cr:'c',t:'I',z:'      if(mon_trans[0].psel==1 &&',f:'apb_scoreboard.sv',l:'141',h:'12',c:'g'}
+,{cr:'m',t:'E',z:'      else',f:'apb_scoreboard.sv',l:'146',h:'0',c:'r'}
 ]},
-{anchor:'cvg474',items:[{z:'     if(/*mon_in2scb_trans.psel===mon2scb_trans.psel &&*/ mon_in2scb_tran...',f:'apb_scoreboard.sv',l:'25',c:'Y',p:'50.00'}
-,{cr:'m',t:'I',z:'     if(/*mon_in2scb_trans.psel===mon2scb_trans.psel &&*/ mon_in2scb_tran...',f:'apb_scoreboard.sv',l:'25',h:'0',c:'r'}
-,{cr:'c',t:'E',z:'   else',f:'apb_scoreboard.sv',l:'31',h:'3',c:'g'}
+{anchor:'cvg471',items:[{z:'      if(mon_trans[1].psel==1 &&',f:'apb_scoreboard.sv',l:'156',c:'G',p:'100.00'}
+,{cr:'c',t:'I',z:'      if(mon_trans[1].psel==1 &&',f:'apb_scoreboard.sv',l:'156',h:'3',c:'g'}
+,{cr:'c',t:'E',z:'      else',f:'apb_scoreboard.sv',l:'165',h:'9',c:'g'}
 ]},
-{anchor:'cvg475',items:[{z:'      if(/*mon_in2scb_trans.psel===mon2scb_trans.psel &&*/ mon_in2scb_tra...',f:'apb_scoreboard.sv',l:'40',c:'G',p:'100.00'}
-,{cr:'c',t:'I',z:'      if(/*mon_in2scb_trans.psel===mon2scb_trans.psel &&*/ mon_in2scb_tra...',f:'apb_scoreboard.sv',l:'40',h:'1',c:'g'}
-,{cr:'c',t:'E',z:'      else',f:'apb_scoreboard.sv',l:'46',h:'4',c:'g'}
+{anchor:'cvg472',items:[{z:'      if(mon_trans[2].psel==0 &&',f:'apb_scoreboard.sv',l:'175',c:'G',p:'100.00'}
+,{cr:'c',t:'I',z:'      if(mon_trans[2].psel==0 &&',f:'apb_scoreboard.sv',l:'175',h:'3',c:'g'}
+,{cr:'c',t:'E',z:'      else',f:'apb_scoreboard.sv',l:'185',h:'9',c:'g'}
 ]}],
-b679:[{dummy:0},
-{anchor:'cvg680',items:[{z:' if(!vif.drv_cb.presetn)',f:'apb_driver.sv',l:'35',c:'G',p:'100.00'}
-,{cr:'c',t:'I',z:' if(!vif.drv_cb.presetn)',f:'apb_driver.sv',l:'35',h:'1',c:'g'}
-,{cr:'c',t:'E',z:' else',f:'apb_driver.sv',l:'52',h:'7',c:'g'}
+b678:[{dummy:0},
+{anchor:'cvg679',items:[{z:' if(!vif.drv_cb.presetn)',f:'apb_driver.sv',l:'37',c:'Y',p:'50.00'}
+,{cr:'m',t:'I',z:' if(!vif.drv_cb.presetn)',f:'apb_driver.sv',l:'37',h:'0',c:'r'}
+,{cr:'c',t:'E',z:' else',f:'apb_driver.sv',l:'54',h:'25',c:'g'}
 ]}],
-b700:[{dummy:0},
-{anchor:'cvg701',items:[{z:'  if(mon_in2scb_trans.write_read==1)',f:'apb_scoreboard.sv',l:'23',c:'G',p:'100.00'}
-,{cr:'c',t:'I',z:'  if(mon_in2scb_trans.write_read==1)',f:'apb_scoreboard.sv',l:'23',h:'3',c:'g'}
-,{cr:'c',t:'E',z:'  else ',f:'apb_scoreboard.sv',l:'38',h:'5',c:'g'}
+b696:[{dummy:0},
+{anchor:'cvg697',items:[{z:'      if(mon_trans[0].psel==1 &&',f:'apb_scoreboard.sv',l:'141',c:'Y',p:'50.00'}
+,{cr:'c',t:'I',z:'      if(mon_trans[0].psel==1 &&',f:'apb_scoreboard.sv',l:'141',h:'12',c:'g'}
+,{cr:'m',t:'E',z:'      else',f:'apb_scoreboard.sv',l:'146',h:'0',c:'r'}
 ]},
-{anchor:'cvg702',items:[{z:'     if(/*mon_in2scb_trans.psel===mon2scb_trans.psel &&*/ mon_in2scb_tran...',f:'apb_scoreboard.sv',l:'25',c:'Y',p:'50.00'}
-,{cr:'m',t:'I',z:'     if(/*mon_in2scb_trans.psel===mon2scb_trans.psel &&*/ mon_in2scb_tran...',f:'apb_scoreboard.sv',l:'25',h:'0',c:'r'}
-,{cr:'c',t:'E',z:'   else',f:'apb_scoreboard.sv',l:'31',h:'3',c:'g'}
+{anchor:'cvg698',items:[{z:'      if(mon_trans[1].psel==1 &&',f:'apb_scoreboard.sv',l:'156',c:'G',p:'100.00'}
+,{cr:'c',t:'I',z:'      if(mon_trans[1].psel==1 &&',f:'apb_scoreboard.sv',l:'156',h:'3',c:'g'}
+,{cr:'c',t:'E',z:'      else',f:'apb_scoreboard.sv',l:'165',h:'9',c:'g'}
 ]},
-{anchor:'cvg703',items:[{z:'      if(/*mon_in2scb_trans.psel===mon2scb_trans.psel &&*/ mon_in2scb_tra...',f:'apb_scoreboard.sv',l:'40',c:'G',p:'100.00'}
-,{cr:'c',t:'I',z:'      if(/*mon_in2scb_trans.psel===mon2scb_trans.psel &&*/ mon_in2scb_tra...',f:'apb_scoreboard.sv',l:'40',h:'1',c:'g'}
-,{cr:'c',t:'E',z:'      else',f:'apb_scoreboard.sv',l:'46',h:'4',c:'g'}
+{anchor:'cvg699',items:[{z:'      if(mon_trans[2].psel==0 &&',f:'apb_scoreboard.sv',l:'175',c:'G',p:'100.00'}
+,{cr:'c',t:'I',z:'      if(mon_trans[2].psel==0 &&',f:'apb_scoreboard.sv',l:'175',h:'3',c:'g'}
+,{cr:'c',t:'E',z:'      else',f:'apb_scoreboard.sv',l:'185',h:'9',c:'g'}
 ]}],
 dummyEnd:0
 };

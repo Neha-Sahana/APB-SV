@@ -10,13 +10,9 @@ logic psel,penable,pwrite,transfer_done,error;
 logic [`data_width-1:0] pwdata,rdata_out;
 logic [(`data_width/8)-1:0] pstrb;
 
-/*constraint c1 {foreach (strb_in[n])
-               if(strb_in[n]==1)
-               {
-                  
-               } } // PSTRB[n] corresponds to PWDATA[(8n + 7):(8n)].
-*/
-constraint c2{pready==1;
+
+constraint c2{
+             
               transfer==1;}
 
 
@@ -35,6 +31,23 @@ return copy;
 endfunction
 endclass
 
-
+/*class apb_transaction1 extends apb_transaction;
+ constraint pready_high {pready==1;}
+ 
+ virtual function apb_transaction copy();
+  apb_transaction1 copy1;
+  copy1=new();
+ copy1.prdata=this.prdata;
+ copy1.wdata_in=this.wdata_in;
+ copy1.strb_in=this.strb_in;
+ copy1.pready=this.pready;
+ copy1.transfer=this.transfer;
+ copy1.write_read=this.write_read;
+ copy1.pslverr=this.pslverr;
+ copy1.addr_in=this.addr_in;
+ copy1.strb_in=this.strb_in;
+  return copy1;
+  endfunction
+endclass*/
 
 
